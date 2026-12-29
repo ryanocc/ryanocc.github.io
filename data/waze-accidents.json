@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-29T15:35:48.368744+00:00",
+  "updatedAt": "2026-12-29T15:40:48.445385+00:00",
   "source": "Waze GeoRSS",
   "count": 2,
   "incidents": [
+    {
+      "id": "bd75960a-6c21-440e-bb60-a8f197a47eac",
+      "title": "alert",
+      "published": "Tue Dec 29 15:39:05 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.557311 -2.459601"
+    },
     {
       "id": "4ff6787d-f7a1-4516-a92d-f98d84ae3c0f",
       "title": "alert",
@@ -16,20 +30,6 @@
       "reliability": 5.0,
       "reportRating": 3.0,
       "point": "53.456186 -2.172812"
-    },
-    {
-      "id": "9bc10cd7-8d7a-4ad8-b165-bc175650c838",
-      "title": "alert",
-      "published": "Tue Dec 29 15:33:38 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A57 - Dawson St",
-      "city": "",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 8.0,
-      "reportRating": 5.0,
-      "point": "53.474326 -2.260932"
     }
   ]
 }
