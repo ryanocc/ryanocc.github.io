@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T17:25:48.403782+00:00",
+  "updatedAt": "2026-12-29T17:30:48.423339+00:00",
   "source": "Waze GeoRSS",
-  "count": 9,
+  "count": 11,
   "incidents": [
     {
       "id": "7e06ab81-080e-480d-a32c-ea0b593a4cde",
@@ -46,6 +46,20 @@
       "point": "53.528244 -2.158321"
     },
     {
+      "id": "ad618c2a-24ef-485c-9802-70cdfb9ebf55",
+      "title": "alert",
+      "published": "Tue Dec 29 17:25:51 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M56 > Warrington",
+      "city": "",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 3.0,
+      "point": "53.361115 -2.294607"
+    },
+    {
       "id": "f212b41c-229e-49e0-a93f-d18c47dd33e0",
       "title": "alert",
       "published": "Tue Dec 29 17:17:15 +0000 2026",
@@ -55,7 +69,7 @@
       "city": "Manchester",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 7.0,
+      "reliability": 8.0,
       "reportRating": 0.0,
       "point": "53.476296 -2.235572"
     },
@@ -88,6 +102,20 @@
       "point": "53.527262 -2.159609"
     },
     {
+      "id": "eb532728-c050-42e0-8ab4-73a041a2136d",
+      "title": "alert",
+      "published": "Tue Dec 29 17:30:27 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A560 - Crookilley Way",
+      "city": "Stockport",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 3.0,
+      "point": "53.420123 -2.138299"
+    },
+    {
       "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
       "title": "alert",
       "published": "Tue Dec 29 16:37:12 +0000 2026",
@@ -111,7 +139,7 @@
       "city": "Chadderton",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
+      "reliability": 6.0,
       "reportRating": 1.0,
       "point": "53.527832 -2.160976"
     },
