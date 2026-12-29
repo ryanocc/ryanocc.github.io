@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T19:25:48.424638+00:00",
+  "updatedAt": "2026-12-29T19:30:48.441140+00:00",
   "source": "Waze GeoRSS",
-  "count": 7,
+  "count": 8,
   "incidents": [
     {
       "id": "c8d73beb-81dc-4a5b-b394-c8404580f21d",
@@ -68,10 +68,38 @@
       "road": "A34 (S) - Handforth Bypass",
       "city": "Cheadle",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
+      "confidence": 3.0,
+      "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.372725 -2.210986"
+    },
+    {
+      "id": "0a104450-d20b-4d0a-a09a-8cdee0959282",
+      "title": "alert",
+      "published": "Tue Dec 29 19:28:38 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A555 (E)",
+      "city": "",
+      "country": "UK",
+      "confidence": 2.0,
+      "reliability": 9.0,
+      "reportRating": 3.0,
+      "point": "53.353182 -2.191251"
+    },
+    {
+      "id": "20a1dd54-1ca4-458c-a459-72de9eb0a666",
+      "title": "alert",
+      "published": "Tue Dec 29 19:22:44 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A663 - Broadway",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 8.0,
+      "reportRating": 4.0,
+      "point": "53.527676 -2.15923"
     },
     {
       "id": "0700ef85-431d-4f9b-b38b-7ed84272795d",
@@ -86,20 +114,6 @@
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.527261 -2.159497"
-    },
-    {
-      "id": "20a1dd54-1ca4-458c-a459-72de9eb0a666",
-      "title": "alert",
-      "published": "Tue Dec 29 19:22:44 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A663 - Broadway",
-      "city": "Chadderton",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 4.0,
-      "point": "53.527676 -2.15923"
     }
   ]
 }
