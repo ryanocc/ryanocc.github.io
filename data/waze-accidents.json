@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-29T21:45:48.453486+00:00",
+  "updatedAt": "2026-12-29T21:50:48.409891+00:00",
   "source": "Waze GeoRSS",
   "count": 4,
   "incidents": [
+    {
+      "id": "24e4912e-5482-4237-a775-5239976d6672",
+      "title": "alert",
+      "published": "Tue Dec 29 21:45:57 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "Bradgate Rd",
+      "city": "Altrincham",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.386679 -2.365832"
+    },
     {
       "id": "adaffc2e-17fe-43fd-8389-04e486787647",
       "title": "alert",
@@ -44,20 +58,6 @@
       "reliability": 8.0,
       "reportRating": 1.0,
       "point": "53.485674 -2.594376"
-    },
-    {
-      "id": "8295603f-a75b-49d1-ab06-d0705ce0d410",
-      "title": "alert",
-      "published": "Tue Dec 29 21:11:37 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A555 (E)",
-      "city": "",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 1.0,
-      "point": "53.352053 -2.186058"
     }
   ]
 }
