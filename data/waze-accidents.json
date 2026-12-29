@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:25:48.495922+00:00",
+  "updatedAt": "2026-12-29T21:30:48.440186+00:00",
   "source": "Waze GeoRSS",
   "count": 6,
   "incidents": [
@@ -16,20 +16,6 @@
       "reliability": 5.0,
       "reportRating": 2.0,
       "point": "53.428293 -2.347812"
-    },
-    {
-      "id": "581029c0-91cf-4a96-bf00-10999ce89fd3",
-      "title": "alert",
-      "published": "Tue Dec 29 20:24:45 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "B6194 - Lees New Rd",
-      "city": "Oldham",
-      "country": "UK",
-      "confidence": 2.0,
-      "reliability": 10.0,
-      "reportRating": 3.0,
-      "point": "53.524534 -2.077036"
     },
     {
       "id": "b7de782f-8c24-4019-bc41-e631dcdcfc82",
@@ -86,6 +72,20 @@
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.352053 -2.186058"
+    },
+    {
+      "id": "28f075da-41b2-4f0d-8c4d-31121e364ec4",
+      "title": "alert",
+      "published": "Tue Dec 29 21:26:46 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A56 - Dunham Rd",
+      "city": "Altrincham",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 2.0,
+      "point": "53.386752 -2.365096"
     }
   ]
 }
