@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T21:10:48.317420+00:00",
+  "updatedAt": "2026-12-29T21:15:48.335263+00:00",
   "source": "Waze GeoRSS",
-  "count": 5,
+  "count": 6,
   "incidents": [
     {
       "id": "adaffc2e-17fe-43fd-8389-04e486787647",
@@ -60,6 +60,20 @@
       "point": "53.485674 -2.594376"
     },
     {
+      "id": "8295603f-a75b-49d1-ab06-d0705ce0d410",
+      "title": "alert",
+      "published": "Tue Dec 29 21:11:37 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A555 (E)",
+      "city": "",
+      "country": "UK",
+      "confidence": 4.0,
+      "reliability": 10.0,
+      "reportRating": 1.0,
+      "point": "53.352053 -2.186058"
+    },
+    {
       "id": "88165b18-626f-4187-817f-62c24c7444b3",
       "title": "alert",
       "published": "Tue Dec 29 21:04:39 +0000 2026",
@@ -68,8 +82,8 @@
       "road": "A555 (W)",
       "city": "",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 8.0,
+      "confidence": 2.0,
+      "reliability": 10.0,
       "reportRating": 3.0,
       "point": "53.35031 -2.17154"
     }
