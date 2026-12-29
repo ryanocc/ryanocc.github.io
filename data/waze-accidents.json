@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T19:20:48.502903+00:00",
+  "updatedAt": "2026-12-29T19:25:48.424638+00:00",
   "source": "Waze GeoRSS",
-  "count": 5,
+  "count": 7,
   "incidents": [
     {
       "id": "c8d73beb-81dc-4a5b-b394-c8404580f21d",
@@ -32,18 +32,18 @@
       "point": "53.592296 -2.130756"
     },
     {
-      "id": "58cd2b4f-223c-4097-ad13-a7dc31c77c6c",
+      "id": "2197a092-9bb7-4e7b-b362-b403ba65e886",
       "title": "alert",
-      "published": "Tue Dec 29 17:52:39 +0000 2026",
+      "published": "Tue Dec 29 19:22:54 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
-      "road": "",
-      "city": "",
+      "road": "A573 - Wigan Rd",
+      "city": "Golborne",
       "country": "UK",
-      "confidence": 2.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.391032 -2.34721"
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.487136 -2.594072"
     },
     {
       "id": "ed43a818-ed3a-45f5-81da-b934b5b46e12",
@@ -60,6 +60,20 @@
       "point": "53.527426 -2.159854"
     },
     {
+      "id": "bfafde2d-d554-488b-b8e2-6a9722d995c8",
+      "title": "alert",
+      "published": "Tue Dec 29 19:24:19 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A34 (S) - Handforth Bypass",
+      "city": "Cheadle",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.372725 -2.210986"
+    },
+    {
       "id": "0700ef85-431d-4f9b-b38b-7ed84272795d",
       "title": "alert",
       "published": "Tue Dec 29 17:09:07 +0000 2026",
@@ -72,6 +86,20 @@
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.527261 -2.159497"
+    },
+    {
+      "id": "20a1dd54-1ca4-458c-a459-72de9eb0a666",
+      "title": "alert",
+      "published": "Tue Dec 29 19:22:44 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A663 - Broadway",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 4.0,
+      "point": "53.527676 -2.15923"
     }
   ]
 }
