@@ -1,21 +1,35 @@
 {
-  "updatedAt": "2026-12-29T15:25:48.519410+00:00",
+  "updatedAt": "2026-12-29T15:35:48.368744+00:00",
   "source": "Waze GeoRSS",
-  "count": 1,
+  "count": 2,
   "incidents": [
     {
-      "id": "fef5b8b0-bbbd-43d5-8ddf-abfd56ca7d62",
+      "id": "4ff6787d-f7a1-4516-a92d-f98d84ae3c0f",
       "title": "alert",
-      "published": "Tue Dec 29 14:04:37 +0000 2026",
+      "published": "Tue Dec 29 15:32:46 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
-      "road": "Water St",
-      "city": "Hyde",
+      "road": "Levenshulme Rd",
+      "city": "Gorton",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 7.0,
-      "reportRating": 1.0,
-      "point": "53.452532 -2.082608"
+      "reliability": 5.0,
+      "reportRating": 3.0,
+      "point": "53.456186 -2.172812"
+    },
+    {
+      "id": "9bc10cd7-8d7a-4ad8-b165-bc175650c838",
+      "title": "alert",
+      "published": "Tue Dec 29 15:33:38 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A57 - Dawson St",
+      "city": "",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 8.0,
+      "reportRating": 5.0,
+      "point": "53.474326 -2.260932"
     }
   ]
 }
