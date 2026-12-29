@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-29T19:55:48.409477+00:00",
+  "updatedAt": "2026-12-29T20:00:48.462629+00:00",
   "source": "Waze GeoRSS",
-  "count": 6,
+  "count": 8,
   "incidents": [
+    {
+      "id": "adaffc2e-17fe-43fd-8389-04e486787647",
+      "title": "alert",
+      "published": "Tue Dec 29 19:59:42 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "Paignton Dr",
+      "city": "Sale",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 2.0,
+      "point": "53.428293 -2.347812"
+    },
     {
       "id": "c8d73beb-81dc-4a5b-b394-c8404580f21d",
       "title": "alert",
@@ -72,6 +86,20 @@
       "reliability": 7.0,
       "reportRating": 0.0,
       "point": "53.527426 -2.159854"
+    },
+    {
+      "id": "ac1c49a5-8158-40ba-b341-30291a002584",
+      "title": "alert",
+      "published": "Tue Dec 29 19:59:45 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A663 - Broadway",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.528569 -2.157742"
     },
     {
       "id": "20a1dd54-1ca4-458c-a459-72de9eb0a666",
