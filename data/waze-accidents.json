@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-29T14:00:48.436202+00:00",
+  "updatedAt": "2026-12-29T14:05:48.486815+00:00",
   "source": "Waze GeoRSS",
-  "count": 3,
+  "count": 4,
   "incidents": [
+    {
+      "id": "fef5b8b0-bbbd-43d5-8ddf-abfd56ca7d62",
+      "title": "alert",
+      "published": "Tue Dec 29 14:04:37 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "Water St",
+      "city": "Hyde",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.452532 -2.082608"
+    },
     {
       "id": "a28487ce-ddfd-4e2f-aa59-2fd52356d5de",
       "title": "alert",
@@ -13,7 +27,7 @@
       "city": "Manchester",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
+      "reliability": 6.0,
       "reportRating": 2.0,
       "point": "53.477079 -2.238261"
     },
@@ -26,8 +40,8 @@
       "road": "A49 - Winwick Link Rd",
       "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
+      "confidence": 2.0,
+      "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.438411 -2.586194"
     },
