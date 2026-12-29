@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T16:35:48.365154+00:00",
+  "updatedAt": "2026-12-29T16:40:48.433015+00:00",
   "source": "Waze GeoRSS",
-  "count": 3,
+  "count": 4,
   "incidents": [
     {
       "id": "673552dc-2747-45d2-b67c-08e9aba4863a",
@@ -44,6 +44,20 @@
       "reliability": 6.0,
       "reportRating": 1.0,
       "point": "53.596723 -2.136534"
+    },
+    {
+      "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
+      "title": "alert",
+      "published": "Tue Dec 29 16:37:12 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A538 - Stamford New Rd",
+      "city": "Altrincham",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 2.0,
+      "point": "53.390804 -2.347453"
     }
   ]
 }
