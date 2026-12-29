@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T11:00:48.476123+00:00",
+  "updatedAt": "2026-12-29T11:05:48.447646+00:00",
   "source": "Waze GeoRSS",
-  "count": 4,
+  "count": 5,
   "incidents": [
     {
       "id": "3c0c4814-f4ab-4bf8-9cb5-ff1e6f791350",
@@ -58,6 +58,20 @@
       "reliability": 5.0,
       "reportRating": 1.0,
       "point": "53.32829 -2.224082"
+    },
+    {
+      "id": "40e1ce97-613e-4f06-9926-441d74876fad",
+      "title": "alert",
+      "published": "Tue Dec 29 11:05:09 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A579 - Bolton Rd",
+      "city": "Atherton",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 3.0,
+      "point": "53.524845 -2.488543"
     }
   ]
 }
