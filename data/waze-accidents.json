@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T19:50:48.493544+00:00",
+  "updatedAt": "2026-12-29T19:55:48.409477+00:00",
   "source": "Waze GeoRSS",
-  "count": 5,
+  "count": 6,
   "incidents": [
     {
       "id": "c8d73beb-81dc-4a5b-b394-c8404580f21d",
@@ -40,10 +40,24 @@
       "road": "A573 - Wigan Rd",
       "city": "Golborne",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 7.0,
+      "confidence": 0.0,
+      "reliability": 8.0,
       "reportRating": 1.0,
       "point": "53.487136 -2.594072"
+    },
+    {
+      "id": "a3cde8fa-3867-40fb-a848-e8fbef4cf4cd",
+      "title": "alert",
+      "published": "Tue Dec 29 19:53:45 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A573 - Wigan Rd",
+      "city": "Golborne",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.485674 -2.594376"
     },
     {
       "id": "ed43a818-ed3a-45f5-81da-b934b5b46e12",
@@ -54,8 +68,8 @@
       "road": "A663 - Broadgate",
       "city": "Chadderton",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
+      "confidence": 1.0,
+      "reliability": 7.0,
       "reportRating": 0.0,
       "point": "53.527426 -2.159854"
     },
@@ -68,7 +82,7 @@
       "road": "A663 - Broadway",
       "city": "Chadderton",
       "country": "UK",
-      "confidence": 4.0,
+      "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 4.0,
       "point": "53.527676 -2.15923"
