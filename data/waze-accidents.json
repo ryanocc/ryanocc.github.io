@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-29T17:15:48.441614+00:00",
+  "updatedAt": "2026-12-29T17:20:48.365476+00:00",
   "source": "Waze GeoRSS",
-  "count": 7,
+  "count": 9,
   "incidents": [
+    {
+      "id": "4d254cdf-de2c-4301-9726-ab98280dc8c2",
+      "title": "alert",
+      "published": "Tue Dec 29 17:17:15 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "Tunstall St",
+      "city": "Gorton",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.476069 -2.163174"
+    },
     {
       "id": "6df0c7ba-c33e-44aa-87c6-de603aa16212",
       "title": "alert",
@@ -18,18 +32,18 @@
       "point": "53.528244 -2.158321"
     },
     {
-      "id": "726e6fb8-4827-4bc8-af32-831736b64435",
+      "id": "f212b41c-229e-49e0-a93f-d18c47dd33e0",
       "title": "alert",
-      "published": "Tue Dec 29 16:21:54 +0000 2026",
+      "published": "Tue Dec 29 17:17:15 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
-      "road": "B6194 - New Broad Ln",
-      "city": "Rochdale",
+      "road": "B6469 - Whitworth St",
+      "city": "Manchester",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 1.0,
-      "point": "53.596723 -2.136534"
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.476296 -2.235572"
     },
     {
       "id": "528c889f-c68e-438f-86ac-3a293fe02c00",
@@ -40,10 +54,24 @@
       "road": "M60 (E & S)",
       "city": "Chadderton",
       "country": "UK",
-      "confidence": 3.0,
+      "confidence": 4.0,
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.527262 -2.159609"
+    },
+    {
+      "id": "726e6fb8-4827-4bc8-af32-831736b64435",
+      "title": "alert",
+      "published": "Tue Dec 29 16:21:54 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "B6194 - New Broad Ln",
+      "city": "Rochdale",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 8.0,
+      "reportRating": 1.0,
+      "point": "53.596723 -2.136534"
     },
     {
       "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
@@ -74,20 +102,6 @@
       "point": "53.527832 -2.160976"
     },
     {
-      "id": "0700ef85-431d-4f9b-b38b-7ed84272795d",
-      "title": "alert",
-      "published": "Tue Dec 29 17:09:07 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A663 - Broadway",
-      "city": "Chadderton",
-      "country": "UK",
-      "confidence": 2.0,
-      "reliability": 9.0,
-      "reportRating": 1.0,
-      "point": "53.527261 -2.159497"
-    },
-    {
       "id": "b42d0317-ab98-4be1-b509-de2e3c9ec274",
       "title": "alert",
       "published": "Tue Dec 29 17:15:40 +0000 2026",
@@ -97,9 +111,23 @@
       "city": "Blackley",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
+      "reliability": 6.0,
       "reportRating": 0.0,
       "point": "53.538843 -2.238895"
+    },
+    {
+      "id": "0700ef85-431d-4f9b-b38b-7ed84272795d",
+      "title": "alert",
+      "published": "Tue Dec 29 17:09:07 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A663 - Broadway",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 3.0,
+      "reliability": 10.0,
+      "reportRating": 1.0,
+      "point": "53.527261 -2.159497"
     }
   ]
 }
