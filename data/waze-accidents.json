@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T17:45:48.370140+00:00",
+  "updatedAt": "2026-12-29T17:50:48.429698+00:00",
   "source": "Waze GeoRSS",
-  "count": 14,
+  "count": 15,
   "incidents": [
     {
       "id": "d0e4773b-a068-4cbf-aa28-19089be79403",
@@ -68,7 +68,7 @@
       "road": "B6469 - Whitworth St",
       "city": "Manchester",
       "country": "UK",
-      "confidence": 2.0,
+      "confidence": 3.0,
       "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.476296 -2.235572"
@@ -83,7 +83,7 @@
       "city": "Droylsden",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
+      "reliability": 7.0,
       "reportRating": 2.0,
       "point": "53.478907 -2.165527"
     },
@@ -172,18 +172,18 @@
       "point": "53.527832 -2.160976"
     },
     {
-      "id": "8701beca-2635-4070-841e-801d6322c7ad",
+      "id": "765ee699-b48f-4062-9686-08836e5c0609",
       "title": "alert",
-      "published": "Tue Dec 29 17:45:17 +0000 2026",
+      "published": "Tue Dec 29 17:48:58 +0000 2026",
       "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A663 - Broadway",
-      "city": "Chadderton",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A555 (E)",
+      "city": "",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
-      "reportRating": 3.0,
-      "point": "53.52695 -2.16025"
+      "reliability": 6.0,
+      "reportRating": 2.0,
+      "point": "53.354562 -2.195837"
     },
     {
       "id": "0700ef85-431d-4f9b-b38b-7ed84272795d",
@@ -198,6 +198,20 @@
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.527261 -2.159497"
+    },
+    {
+      "id": "8701beca-2635-4070-841e-801d6322c7ad",
+      "title": "alert",
+      "published": "Tue Dec 29 17:45:17 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A663 - Broadway",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 3.0,
+      "point": "53.52695 -2.16025"
     }
   ]
 }
