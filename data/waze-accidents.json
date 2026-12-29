@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T18:40:48.610627+00:00",
+  "updatedAt": "2026-12-29T18:45:48.447882+00:00",
   "source": "Waze GeoRSS",
-  "count": 13,
+  "count": 11,
   "incidents": [
     {
       "id": "4d254cdf-de2c-4301-9726-ab98280dc8c2",
@@ -46,34 +46,6 @@
       "point": "53.354839 -2.19631"
     },
     {
-      "id": "d11cc177-027b-4993-a7c8-decad6d354e9",
-      "title": "alert",
-      "published": "Tue Dec 29 18:19:30 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "B6469 - Whitworth St",
-      "city": "Manchester",
-      "country": "UK",
-      "confidence": 2.0,
-      "reliability": 10.0,
-      "reportRating": 5.0,
-      "point": "53.476124 -2.236123"
-    },
-    {
-      "id": "528c889f-c68e-438f-86ac-3a293fe02c00",
-      "title": "alert",
-      "published": "Tue Dec 29 16:44:47 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "M60 (E & S)",
-      "city": "Chadderton",
-      "country": "UK",
-      "confidence": 4.0,
-      "reliability": 10.0,
-      "reportRating": 1.0,
-      "point": "53.527262 -2.159609"
-    },
-    {
       "id": "0361603b-0002-4b25-9a26-a3d6fa9ec965",
       "title": "alert",
       "published": "Tue Dec 29 17:41:56 +0000 2026",
@@ -86,20 +58,6 @@
       "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.420086 -2.138725"
-    },
-    {
-      "id": "58cd2b4f-223c-4097-ad13-a7dc31c77c6c",
-      "title": "alert",
-      "published": "Tue Dec 29 17:52:39 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "",
-      "city": "",
-      "country": "UK",
-      "confidence": 2.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.391032 -2.34721"
     },
     {
       "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
@@ -116,18 +74,18 @@
       "point": "53.390804 -2.347453"
     },
     {
-      "id": "404d1b53-9245-4017-8cf4-613fbe298880",
+      "id": "58cd2b4f-223c-4097-ad13-a7dc31c77c6c",
       "title": "alert",
-      "published": "Tue Dec 29 17:04:44 +0000 2026",
+      "published": "Tue Dec 29 17:52:39 +0000 2026",
       "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A663 - Broadgate",
-      "city": "Chadderton",
+      "subtype": "",
+      "road": "",
+      "city": "",
       "country": "UK",
-      "confidence": 3.0,
+      "confidence": 2.0,
       "reliability": 10.0,
-      "reportRating": 1.0,
-      "point": "53.527832 -2.160976"
+      "reportRating": 2.0,
+      "point": "53.391032 -2.34721"
     },
     {
       "id": "ed43a818-ed3a-45f5-81da-b934b5b46e12",
@@ -142,6 +100,20 @@
       "reliability": 5.0,
       "reportRating": 0.0,
       "point": "53.527426 -2.159854"
+    },
+    {
+      "id": "404d1b53-9245-4017-8cf4-613fbe298880",
+      "title": "alert",
+      "published": "Tue Dec 29 17:04:44 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A663 - Broadgate",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 4.0,
+      "reliability": 10.0,
+      "reportRating": 1.0,
+      "point": "53.527832 -2.160976"
     },
     {
       "id": "6078c777-7819-4e43-9fa8-750c006e8ba6",
@@ -167,7 +139,7 @@
       "city": "Bury",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 7.0,
+      "reliability": 8.0,
       "reportRating": 2.0,
       "point": "53.59688 -2.290992"
     },
