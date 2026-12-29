@@ -1,8 +1,36 @@
 {
-  "updatedAt": "2026-12-29T14:30:48.463924+00:00",
+  "updatedAt": "2026-12-29T14:35:48.487201+00:00",
   "source": "Waze GeoRSS",
-  "count": 2,
+  "count": 4,
   "incidents": [
+    {
+      "id": "b4c41d7f-e70b-4fa5-9c1d-0031dcf4a909",
+      "title": "alert",
+      "published": "Tue Dec 29 14:34:31 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.312764 -2.327901"
+    },
+    {
+      "id": "0564bea6-621d-486b-86a2-30d079d3a0c7",
+      "title": "alert",
+      "published": "Tue Dec 29 14:31:51 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.51495 -2.447345"
+    },
     {
       "id": "fef5b8b0-bbbd-43d5-8ddf-abfd56ca7d62",
       "title": "alert",
@@ -13,7 +41,7 @@
       "city": "Hyde",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
+      "reliability": 6.0,
       "reportRating": 1.0,
       "point": "53.452532 -2.082608"
     },
