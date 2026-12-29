@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T17:30:48.423339+00:00",
+  "updatedAt": "2026-12-29T17:35:48.491019+00:00",
   "source": "Waze GeoRSS",
-  "count": 11,
+  "count": 10,
   "incidents": [
     {
       "id": "7e06ab81-080e-480d-a32c-ea0b593a4cde",
@@ -46,20 +46,6 @@
       "point": "53.528244 -2.158321"
     },
     {
-      "id": "ad618c2a-24ef-485c-9802-70cdfb9ebf55",
-      "title": "alert",
-      "published": "Tue Dec 29 17:25:51 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "M56 > Warrington",
-      "city": "",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 3.0,
-      "point": "53.361115 -2.294607"
-    },
-    {
       "id": "f212b41c-229e-49e0-a93f-d18c47dd33e0",
       "title": "alert",
       "published": "Tue Dec 29 17:17:15 +0000 2026",
@@ -72,20 +58,6 @@
       "reliability": 8.0,
       "reportRating": 0.0,
       "point": "53.476296 -2.235572"
-    },
-    {
-      "id": "726e6fb8-4827-4bc8-af32-831736b64435",
-      "title": "alert",
-      "published": "Tue Dec 29 16:21:54 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "B6194 - New Broad Ln",
-      "city": "Rochdale",
-      "country": "UK",
-      "confidence": 2.0,
-      "reliability": 9.0,
-      "reportRating": 1.0,
-      "point": "53.596723 -2.136534"
     },
     {
       "id": "528c889f-c68e-438f-86ac-3a293fe02c00",
@@ -102,18 +74,18 @@
       "point": "53.527262 -2.159609"
     },
     {
-      "id": "eb532728-c050-42e0-8ab4-73a041a2136d",
+      "id": "726e6fb8-4827-4bc8-af32-831736b64435",
       "title": "alert",
-      "published": "Tue Dec 29 17:30:27 +0000 2026",
+      "published": "Tue Dec 29 16:21:54 +0000 2026",
       "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A560 - Crookilley Way",
-      "city": "Stockport",
+      "subtype": "",
+      "road": "B6194 - New Broad Ln",
+      "city": "Rochdale",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 3.0,
-      "point": "53.420123 -2.138299"
+      "confidence": 2.0,
+      "reliability": 10.0,
+      "reportRating": 1.0,
+      "point": "53.596723 -2.136534"
     },
     {
       "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
@@ -128,6 +100,20 @@
       "reliability": 7.0,
       "reportRating": 2.0,
       "point": "53.390804 -2.347453"
+    },
+    {
+      "id": "eb532728-c050-42e0-8ab4-73a041a2136d",
+      "title": "alert",
+      "published": "Tue Dec 29 17:30:27 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A560 - Crookilley Way",
+      "city": "Stockport",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 9.0,
+      "reportRating": 3.0,
+      "point": "53.420123 -2.138299"
     },
     {
       "id": "404d1b53-9245-4017-8cf4-613fbe298880",
