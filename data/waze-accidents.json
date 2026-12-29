@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T18:45:48.447882+00:00",
+  "updatedAt": "2026-12-29T18:50:48.375719+00:00",
   "source": "Waze GeoRSS",
-  "count": 11,
+  "count": 12,
   "incidents": [
     {
       "id": "4d254cdf-de2c-4301-9726-ab98280dc8c2",
@@ -46,6 +46,34 @@
       "point": "53.354839 -2.19631"
     },
     {
+      "id": "58cd2b4f-223c-4097-ad13-a7dc31c77c6c",
+      "title": "alert",
+      "published": "Tue Dec 29 17:52:39 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "UK",
+      "confidence": 2.0,
+      "reliability": 10.0,
+      "reportRating": 2.0,
+      "point": "53.391032 -2.34721"
+    },
+    {
+      "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
+      "title": "alert",
+      "published": "Tue Dec 29 16:37:12 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A538 - Stamford New Rd",
+      "city": "Altrincham",
+      "country": "UK",
+      "confidence": 2.0,
+      "reliability": 10.0,
+      "reportRating": 2.0,
+      "point": "53.390804 -2.347453"
+    },
+    {
       "id": "0361603b-0002-4b25-9a26-a3d6fa9ec965",
       "title": "alert",
       "published": "Tue Dec 29 17:41:56 +0000 2026",
@@ -60,32 +88,18 @@
       "point": "53.420086 -2.138725"
     },
     {
-      "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
+      "id": "0cc9d49e-d375-4992-8e2f-aa0c10209311",
       "title": "alert",
-      "published": "Tue Dec 29 16:37:12 +0000 2026",
+      "published": "Tue Dec 29 18:49:43 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
-      "road": "A538 - Stamford New Rd",
-      "city": "Altrincham",
+      "road": "A6041 - Blackfriars Rd",
+      "city": "Irwell Riverside",
       "country": "UK",
-      "confidence": 2.0,
-      "reliability": 9.0,
+      "confidence": 0.0,
+      "reliability": 5.0,
       "reportRating": 2.0,
-      "point": "53.390804 -2.347453"
-    },
-    {
-      "id": "58cd2b4f-223c-4097-ad13-a7dc31c77c6c",
-      "title": "alert",
-      "published": "Tue Dec 29 17:52:39 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "",
-      "city": "",
-      "country": "UK",
-      "confidence": 2.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.391032 -2.34721"
+      "point": "53.485134 -2.249987"
     },
     {
       "id": "ed43a818-ed3a-45f5-81da-b934b5b46e12",
@@ -138,8 +152,8 @@
       "road": "A56 - Peel Way",
       "city": "Bury",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 8.0,
+      "confidence": 2.0,
+      "reliability": 9.0,
       "reportRating": 2.0,
       "point": "53.59688 -2.290992"
     },
