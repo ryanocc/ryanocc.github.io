@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T17:35:48.491019+00:00",
+  "updatedAt": "2026-12-29T17:40:48.486004+00:00",
   "source": "Waze GeoRSS",
-  "count": 10,
+  "count": 12,
   "incidents": [
     {
       "id": "7e06ab81-080e-480d-a32c-ea0b593a4cde",
@@ -16,6 +16,20 @@
       "reliability": 6.0,
       "reportRating": 0.0,
       "point": "53.427045 -2.242818"
+    },
+    {
+      "id": "d0e4773b-a068-4cbf-aa28-19089be79403",
+      "title": "alert",
+      "published": "Tue Dec 29 17:35:44 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.55147 -2.515235"
     },
     {
       "id": "4d254cdf-de2c-4301-9726-ab98280dc8c2",
@@ -60,6 +74,20 @@
       "point": "53.476296 -2.235572"
     },
     {
+      "id": "726e6fb8-4827-4bc8-af32-831736b64435",
+      "title": "alert",
+      "published": "Tue Dec 29 16:21:54 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "B6194 - New Broad Ln",
+      "city": "Rochdale",
+      "country": "UK",
+      "confidence": 3.0,
+      "reliability": 10.0,
+      "reportRating": 1.0,
+      "point": "53.596723 -2.136534"
+    },
+    {
       "id": "528c889f-c68e-438f-86ac-3a293fe02c00",
       "title": "alert",
       "published": "Tue Dec 29 16:44:47 +0000 2026",
@@ -72,20 +100,6 @@
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.527262 -2.159609"
-    },
-    {
-      "id": "726e6fb8-4827-4bc8-af32-831736b64435",
-      "title": "alert",
-      "published": "Tue Dec 29 16:21:54 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "B6194 - New Broad Ln",
-      "city": "Rochdale",
-      "country": "UK",
-      "confidence": 2.0,
-      "reliability": 10.0,
-      "reportRating": 1.0,
-      "point": "53.596723 -2.136534"
     },
     {
       "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
@@ -110,8 +124,8 @@
       "road": "A560 - Crookilley Way",
       "city": "Stockport",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 9.0,
+      "confidence": 2.0,
+      "reliability": 10.0,
       "reportRating": 3.0,
       "point": "53.420123 -2.138299"
     },
@@ -124,8 +138,8 @@
       "road": "A663 - Broadgate",
       "city": "Chadderton",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
+      "confidence": 1.0,
+      "reliability": 7.0,
       "reportRating": 1.0,
       "point": "53.527832 -2.160976"
     },
@@ -142,6 +156,20 @@
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.527261 -2.159497"
+    },
+    {
+      "id": "7875a779-cbef-44f3-8bbe-970f284d4d22",
+      "title": "alert",
+      "published": "Tue Dec 29 17:38:02 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M60 (CW)",
+      "city": "",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.480122 -2.375674"
     }
   ]
 }
