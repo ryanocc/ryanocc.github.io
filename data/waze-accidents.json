@@ -1,22 +1,8 @@
 {
-  "updatedAt": "2026-12-29T17:40:48.486004+00:00",
+  "updatedAt": "2026-12-29T17:45:48.370140+00:00",
   "source": "Waze GeoRSS",
-  "count": 12,
+  "count": 14,
   "incidents": [
-    {
-      "id": "7e06ab81-080e-480d-a32c-ea0b593a4cde",
-      "title": "alert",
-      "published": "Tue Dec 29 17:25:17 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "",
-      "city": "",
-      "country": "",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 0.0,
-      "point": "53.427045 -2.242818"
-    },
     {
       "id": "d0e4773b-a068-4cbf-aa28-19089be79403",
       "title": "alert",
@@ -60,6 +46,20 @@
       "point": "53.528244 -2.158321"
     },
     {
+      "id": "5a300463-9669-4513-84af-893a852cc44d",
+      "title": "alert",
+      "published": "Tue Dec 29 17:42:36 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A555 > Buxton",
+      "city": "",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 2.0,
+      "point": "53.354839 -2.19631"
+    },
+    {
       "id": "f212b41c-229e-49e0-a93f-d18c47dd33e0",
       "title": "alert",
       "published": "Tue Dec 29 17:17:15 +0000 2026",
@@ -68,10 +68,24 @@
       "road": "B6469 - Whitworth St",
       "city": "Manchester",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 8.0,
+      "confidence": 2.0,
+      "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.476296 -2.235572"
+    },
+    {
+      "id": "299300af-5fb0-4198-a2db-d0a82b24e7ce",
+      "title": "alert",
+      "published": "Tue Dec 29 17:45:27 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "Edge Ln",
+      "city": "Droylsden",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 2.0,
+      "point": "53.478907 -2.165527"
     },
     {
       "id": "726e6fb8-4827-4bc8-af32-831736b64435",
@@ -102,6 +116,34 @@
       "point": "53.527262 -2.159609"
     },
     {
+      "id": "2c6b4d47-1eda-421a-91f1-b72447d2c8a6",
+      "title": "alert",
+      "published": "Tue Dec 29 17:43:51 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "Heaton Norris",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.417622 -2.170816"
+    },
+    {
+      "id": "0361603b-0002-4b25-9a26-a3d6fa9ec965",
+      "title": "alert",
+      "published": "Tue Dec 29 17:41:56 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A560 - Crookilley Way",
+      "city": "Stockport",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 2.0,
+      "point": "53.420086 -2.138725"
+    },
+    {
       "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
       "title": "alert",
       "published": "Tue Dec 29 16:37:12 +0000 2026",
@@ -114,20 +156,6 @@
       "reliability": 7.0,
       "reportRating": 2.0,
       "point": "53.390804 -2.347453"
-    },
-    {
-      "id": "eb532728-c050-42e0-8ab4-73a041a2136d",
-      "title": "alert",
-      "published": "Tue Dec 29 17:30:27 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A560 - Crookilley Way",
-      "city": "Stockport",
-      "country": "UK",
-      "confidence": 2.0,
-      "reliability": 10.0,
-      "reportRating": 3.0,
-      "point": "53.420123 -2.138299"
     },
     {
       "id": "404d1b53-9245-4017-8cf4-613fbe298880",
@@ -144,6 +172,20 @@
       "point": "53.527832 -2.160976"
     },
     {
+      "id": "8701beca-2635-4070-841e-801d6322c7ad",
+      "title": "alert",
+      "published": "Tue Dec 29 17:45:17 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A663 - Broadway",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 3.0,
+      "point": "53.52695 -2.16025"
+    },
+    {
       "id": "0700ef85-431d-4f9b-b38b-7ed84272795d",
       "title": "alert",
       "published": "Tue Dec 29 17:09:07 +0000 2026",
@@ -152,24 +194,10 @@
       "road": "A663 - Broadway",
       "city": "Chadderton",
       "country": "UK",
-      "confidence": 4.0,
+      "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.527261 -2.159497"
-    },
-    {
-      "id": "7875a779-cbef-44f3-8bbe-970f284d4d22",
-      "title": "alert",
-      "published": "Tue Dec 29 17:38:02 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "M60 (CW)",
-      "city": "",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 0.0,
-      "point": "53.480122 -2.375674"
     }
   ]
 }
