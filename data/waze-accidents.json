@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T15:40:48.445385+00:00",
+  "updatedAt": "2026-12-29T15:45:48.437252+00:00",
   "source": "Waze GeoRSS",
-  "count": 2,
+  "count": 3,
   "incidents": [
     {
       "id": "bd75960a-6c21-440e-bb60-a8f197a47eac",
@@ -26,10 +26,24 @@
       "road": "Levenshulme Rd",
       "city": "Gorton",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 1.0,
+      "reliability": 7.0,
       "reportRating": 3.0,
       "point": "53.456186 -2.172812"
+    },
+    {
+      "id": "04bfd6ab-beac-4e7e-a5f7-b357dda89319",
+      "title": "alert",
+      "published": "Tue Dec 29 15:45:08 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "Manchester",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 2.0,
+      "point": "53.474843 -2.261242"
     }
   ]
 }
