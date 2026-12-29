@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T16:40:48.433015+00:00",
+  "updatedAt": "2026-12-29T16:45:48.457161+00:00",
   "source": "Waze GeoRSS",
-  "count": 4,
+  "count": 5,
   "incidents": [
     {
       "id": "673552dc-2747-45d2-b67c-08e9aba4863a",
@@ -26,10 +26,24 @@
       "road": "B6469 - Whitworth St",
       "city": "Manchester",
       "country": "UK",
-      "confidence": 3.0,
+      "confidence": 4.0,
       "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.476325 -2.235484"
+    },
+    {
+      "id": "528c889f-c68e-438f-86ac-3a293fe02c00",
+      "title": "alert",
+      "published": "Tue Dec 29 16:44:47 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M60 (E & S)",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.527262 -2.159609"
     },
     {
       "id": "726e6fb8-4827-4bc8-af32-831736b64435",
