@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T18:35:48.436408+00:00",
+  "updatedAt": "2026-12-29T18:40:48.610627+00:00",
   "source": "Waze GeoRSS",
-  "count": 15,
+  "count": 13,
   "incidents": [
     {
       "id": "4d254cdf-de2c-4301-9726-ab98280dc8c2",
@@ -55,7 +55,7 @@
       "city": "Manchester",
       "country": "UK",
       "confidence": 2.0,
-      "reliability": 9.0,
+      "reliability": 10.0,
       "reportRating": 5.0,
       "point": "53.476124 -2.236123"
     },
@@ -74,18 +74,18 @@
       "point": "53.527262 -2.159609"
     },
     {
-      "id": "378690e7-31d0-475b-92e0-7aa58c1a5d36",
+      "id": "0361603b-0002-4b25-9a26-a3d6fa9ec965",
       "title": "alert",
-      "published": "Tue Dec 29 18:17:11 +0000 2026",
+      "published": "Tue Dec 29 17:41:56 +0000 2026",
       "type": "ACCIDENT",
-      "subtype": "",
-      "road": "",
-      "city": "Trafford Park",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A560 - Crookilley Way",
+      "city": "Stockport",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 0.0,
-      "point": "53.463234 -2.348855"
+      "confidence": 5.0,
+      "reliability": 10.0,
+      "reportRating": 2.0,
+      "point": "53.420086 -2.138725"
     },
     {
       "id": "58cd2b4f-223c-4097-ad13-a7dc31c77c6c",
@@ -110,38 +110,10 @@
       "road": "A538 - Stamford New Rd",
       "city": "Altrincham",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 8.0,
+      "confidence": 2.0,
+      "reliability": 9.0,
       "reportRating": 2.0,
       "point": "53.390804 -2.347453"
-    },
-    {
-      "id": "0361603b-0002-4b25-9a26-a3d6fa9ec965",
-      "title": "alert",
-      "published": "Tue Dec 29 17:41:56 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A560 - Crookilley Way",
-      "city": "Stockport",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.420086 -2.138725"
-    },
-    {
-      "id": "ed43a818-ed3a-45f5-81da-b934b5b46e12",
-      "title": "alert",
-      "published": "Tue Dec 29 18:09:36 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A663 - Broadgate",
-      "city": "Chadderton",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
-      "reportRating": 0.0,
-      "point": "53.527426 -2.159854"
     },
     {
       "id": "404d1b53-9245-4017-8cf4-613fbe298880",
@@ -158,32 +130,18 @@
       "point": "53.527832 -2.160976"
     },
     {
-      "id": "f7d64828-ce53-4450-8996-d3957e579fde",
+      "id": "ed43a818-ed3a-45f5-81da-b934b5b46e12",
       "title": "alert",
-      "published": "Tue Dec 29 18:17:27 +0000 2026",
+      "published": "Tue Dec 29 18:09:36 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
-      "road": "A680 - Spotland Rd",
-      "city": "Rochdale",
+      "road": "A663 - Broadgate",
+      "city": "Chadderton",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 8.0,
-      "reportRating": 2.0,
-      "point": "53.620013 -2.166799"
-    },
-    {
-      "id": "9b4fc010-bc11-4046-9d54-1b6e3bd9c9a9",
-      "title": "alert",
-      "published": "Tue Dec 29 18:27:06 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A56 - Dunham Rd",
-      "city": "Altrincham",
-      "country": "UK",
-      "confidence": 1.0,
-      "reliability": 8.0,
-      "reportRating": 2.0,
-      "point": "53.386753 -2.365248"
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.527426 -2.159854"
     },
     {
       "id": "6078c777-7819-4e43-9fa8-750c006e8ba6",
@@ -198,6 +156,20 @@
       "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.390435 -2.350056"
+    },
+    {
+      "id": "419380db-e7e0-4ae3-99bb-5399bc187cc5",
+      "title": "alert",
+      "published": "Tue Dec 29 18:36:35 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A56 - Peel Way",
+      "city": "Bury",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 2.0,
+      "point": "53.59688 -2.290992"
     },
     {
       "id": "0700ef85-431d-4f9b-b38b-7ed84272795d",
