@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T11:55:48.580246+00:00",
+  "updatedAt": "2026-12-29T12:00:48.440142+00:00",
   "source": "Waze GeoRSS",
-  "count": 2,
+  "count": 3,
   "incidents": [
     {
       "id": "6468b948-f038-4f01-af1c-4b6319698af1",
@@ -18,6 +18,20 @@
       "point": "53.556229 -2.598098"
     },
     {
+      "id": "eec14434-9b3f-4f73-8556-9b1aea65bdc2",
+      "title": "alert",
+      "published": "Tue Dec 29 11:57:59 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.519898 -2.390693"
+    },
+    {
       "id": "40e1ce97-613e-4f06-9926-441d74876fad",
       "title": "alert",
       "published": "Tue Dec 29 11:05:09 +0000 2026",
@@ -27,7 +41,7 @@
       "city": "Atherton",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 8.0,
+      "reliability": 9.0,
       "reportRating": 3.0,
       "point": "53.524845 -2.488543"
     }
