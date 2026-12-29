@@ -1,22 +1,8 @@
 {
-  "updatedAt": "2026-12-29T18:20:48.470870+00:00",
+  "updatedAt": "2026-12-29T18:25:48.530647+00:00",
   "source": "Waze GeoRSS",
-  "count": 19,
+  "count": 14,
   "incidents": [
-    {
-      "id": "d0e4773b-a068-4cbf-aa28-19089be79403",
-      "title": "alert",
-      "published": "Tue Dec 29 17:35:44 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "",
-      "city": "",
-      "country": "",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 0.0,
-      "point": "53.55147 -2.515235"
-    },
     {
       "id": "4d254cdf-de2c-4301-9726-ab98280dc8c2",
       "title": "alert",
@@ -68,24 +54,10 @@
       "road": "B6469 - Whitworth St",
       "city": "Manchester",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
+      "confidence": 1.0,
+      "reliability": 8.0,
       "reportRating": 5.0,
       "point": "53.476124 -2.236123"
-    },
-    {
-      "id": "726e6fb8-4827-4bc8-af32-831736b64435",
-      "title": "alert",
-      "published": "Tue Dec 29 16:21:54 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "B6194 - New Broad Ln",
-      "city": "Rochdale",
-      "country": "UK",
-      "confidence": 3.0,
-      "reliability": 10.0,
-      "reportRating": 1.0,
-      "point": "53.596723 -2.136534"
     },
     {
       "id": "528c889f-c68e-438f-86ac-3a293fe02c00",
@@ -180,8 +152,8 @@
       "road": "A663 - Broadgate",
       "city": "Chadderton",
       "country": "UK",
-      "confidence": 2.0,
-      "reliability": 9.0,
+      "confidence": 1.0,
+      "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.527832 -2.160976"
     },
@@ -195,37 +167,9 @@
       "city": "Rochdale",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
+      "reliability": 7.0,
       "reportRating": 2.0,
       "point": "53.620013 -2.166799"
-    },
-    {
-      "id": "739fd570-e151-4848-bd0d-93bd88fb4cbc",
-      "title": "alert",
-      "published": "Tue Dec 29 18:03:50 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A56 - Dunham Rd",
-      "city": "Altrincham",
-      "country": "UK",
-      "confidence": 4.0,
-      "reliability": 10.0,
-      "reportRating": 0.0,
-      "point": "53.386709 -2.365643"
-    },
-    {
-      "id": "a68a2aac-7c65-48ae-8b29-f0aab7b1f643",
-      "title": "alert",
-      "published": "Tue Dec 29 18:20:33 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A34 (N) - Handforth Bypass",
-      "city": "Stockport",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
-      "reportRating": 0.0,
-      "point": "53.367088 -2.209733"
     },
     {
       "id": "6078c777-7819-4e43-9fa8-750c006e8ba6",
@@ -237,7 +181,7 @@
       "city": "Altrincham",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
+      "reliability": 6.0,
       "reportRating": 0.0,
       "point": "53.390435 -2.350056"
     },
@@ -254,20 +198,6 @@
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.527261 -2.159497"
-    },
-    {
-      "id": "c588647f-80ab-4eb6-acc8-3ee16a71023b",
-      "title": "alert",
-      "published": "Tue Dec 29 18:10:55 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "M60 (CW)",
-      "city": "",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 1.0,
-      "point": "53.485033 -2.37611"
     }
   ]
 }
