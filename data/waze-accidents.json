@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:50:48.375719+00:00",
+  "updatedAt": "2026-12-29T18:55:48.375620+00:00",
   "source": "Waze GeoRSS",
   "count": 12,
   "incidents": [
@@ -46,6 +46,20 @@
       "point": "53.354839 -2.19631"
     },
     {
+      "id": "0361603b-0002-4b25-9a26-a3d6fa9ec965",
+      "title": "alert",
+      "published": "Tue Dec 29 17:41:56 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A560 - Crookilley Way",
+      "city": "Stockport",
+      "country": "UK",
+      "confidence": 5.0,
+      "reliability": 10.0,
+      "reportRating": 2.0,
+      "point": "53.420086 -2.138725"
+    },
+    {
       "id": "58cd2b4f-223c-4097-ad13-a7dc31c77c6c",
       "title": "alert",
       "published": "Tue Dec 29 17:52:39 +0000 2026",
@@ -74,20 +88,6 @@
       "point": "53.390804 -2.347453"
     },
     {
-      "id": "0361603b-0002-4b25-9a26-a3d6fa9ec965",
-      "title": "alert",
-      "published": "Tue Dec 29 17:41:56 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A560 - Crookilley Way",
-      "city": "Stockport",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.420086 -2.138725"
-    },
-    {
       "id": "0cc9d49e-d375-4992-8e2f-aa0c10209311",
       "title": "alert",
       "published": "Tue Dec 29 18:49:43 +0000 2026",
@@ -96,10 +96,24 @@
       "road": "A6041 - Blackfriars Rd",
       "city": "Irwell Riverside",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 1.0,
+      "reliability": 7.0,
       "reportRating": 2.0,
       "point": "53.485134 -2.249987"
+    },
+    {
+      "id": "404d1b53-9245-4017-8cf4-613fbe298880",
+      "title": "alert",
+      "published": "Tue Dec 29 17:04:44 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A663 - Broadgate",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 5.0,
+      "reliability": 10.0,
+      "reportRating": 1.0,
+      "point": "53.527832 -2.160976"
     },
     {
       "id": "ed43a818-ed3a-45f5-81da-b934b5b46e12",
@@ -114,20 +128,6 @@
       "reliability": 5.0,
       "reportRating": 0.0,
       "point": "53.527426 -2.159854"
-    },
-    {
-      "id": "404d1b53-9245-4017-8cf4-613fbe298880",
-      "title": "alert",
-      "published": "Tue Dec 29 17:04:44 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A663 - Broadgate",
-      "city": "Chadderton",
-      "country": "UK",
-      "confidence": 4.0,
-      "reliability": 10.0,
-      "reportRating": 1.0,
-      "point": "53.527832 -2.160976"
     },
     {
       "id": "6078c777-7819-4e43-9fa8-750c006e8ba6",
@@ -152,8 +152,8 @@
       "road": "A56 - Peel Way",
       "city": "Bury",
       "country": "UK",
-      "confidence": 2.0,
-      "reliability": 9.0,
+      "confidence": 3.0,
+      "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.59688 -2.290992"
     },
