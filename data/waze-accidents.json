@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T20:20:48.435102+00:00",
+  "updatedAt": "2026-12-29T20:25:48.435150+00:00",
   "source": "Waze GeoRSS",
-  "count": 6,
+  "count": 5,
   "incidents": [
     {
       "id": "adaffc2e-17fe-43fd-8389-04e486787647",
@@ -32,32 +32,18 @@
       "point": "53.594218 -2.132741"
     },
     {
-      "id": "c00db8af-fae7-4fb0-87cc-3b9db6fd0f5b",
+      "id": "581029c0-91cf-4a96-bf00-10999ce89fd3",
       "title": "alert",
-      "published": "Tue Dec 29 19:04:31 +0000 2026",
+      "published": "Tue Dec 29 20:24:45 +0000 2026",
       "type": "ACCIDENT",
-      "subtype": "",
-      "road": "B6194 - Broad Ln",
-      "city": "",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 1.0,
-      "point": "53.592296 -2.130756"
-    },
-    {
-      "id": "a3cde8fa-3867-40fb-a848-e8fbef4cf4cd",
-      "title": "alert",
-      "published": "Tue Dec 29 19:53:45 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A573 - Wigan Rd",
-      "city": "Golborne",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "B6194 - Lees New Rd",
+      "city": "Oldham",
       "country": "UK",
       "confidence": 0.0,
       "reliability": 5.0,
-      "reportRating": 1.0,
-      "point": "53.485674 -2.594376"
+      "reportRating": 3.0,
+      "point": "53.524534 -2.077036"
     },
     {
       "id": "2197a092-9bb7-4e7b-b362-b403ba65e886",
@@ -74,18 +60,18 @@
       "point": "53.487136 -2.594072"
     },
     {
-      "id": "20a1dd54-1ca4-458c-a459-72de9eb0a666",
+      "id": "a3cde8fa-3867-40fb-a848-e8fbef4cf4cd",
       "title": "alert",
-      "published": "Tue Dec 29 19:22:44 +0000 2026",
+      "published": "Tue Dec 29 19:53:45 +0000 2026",
       "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A663 - Broadway",
-      "city": "Chadderton",
+      "subtype": "",
+      "road": "A573 - Wigan Rd",
+      "city": "Golborne",
       "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 4.0,
-      "point": "53.527676 -2.15923"
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.485674 -2.594376"
     }
   ]
 }
