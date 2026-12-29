@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T14:15:48.407990+00:00",
+  "updatedAt": "2026-12-29T14:20:48.457732+00:00",
   "source": "Waze GeoRSS",
-  "count": 3,
+  "count": 4,
   "incidents": [
     {
       "id": "fef5b8b0-bbbd-43d5-8ddf-abfd56ca7d62",
@@ -44,6 +44,20 @@
       "reliability": 7.0,
       "reportRating": 1.0,
       "point": "53.452714 -2.084026"
+    },
+    {
+      "id": "c2cfa70f-b6a9-450b-9834-73b0bce566a6",
+      "title": "alert",
+      "published": "Tue Dec 29 14:18:51 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M60 (ACW)",
+      "city": "",
+      "country": "UK",
+      "confidence": 4.0,
+      "reliability": 10.0,
+      "reportRating": 2.0,
+      "point": "53.494219 -2.3828"
     }
   ]
 }
