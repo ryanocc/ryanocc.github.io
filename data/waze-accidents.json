@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T18:15:48.407776+00:00",
+  "updatedAt": "2026-12-29T18:20:48.470870+00:00",
   "source": "Waze GeoRSS",
-  "count": 17,
+  "count": 19,
   "incidents": [
     {
       "id": "d0e4773b-a068-4cbf-aa28-19089be79403",
@@ -60,6 +60,20 @@
       "point": "53.354839 -2.19631"
     },
     {
+      "id": "d11cc177-027b-4993-a7c8-decad6d354e9",
+      "title": "alert",
+      "published": "Tue Dec 29 18:19:30 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "B6469 - Whitworth St",
+      "city": "Manchester",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 5.0,
+      "point": "53.476124 -2.236123"
+    },
+    {
       "id": "726e6fb8-4827-4bc8-af32-831736b64435",
       "title": "alert",
       "published": "Tue Dec 29 16:21:54 +0000 2026",
@@ -88,18 +102,18 @@
       "point": "53.527262 -2.159609"
     },
     {
-      "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
+      "id": "378690e7-31d0-475b-92e0-7aa58c1a5d36",
       "title": "alert",
-      "published": "Tue Dec 29 16:37:12 +0000 2026",
+      "published": "Tue Dec 29 18:17:11 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
-      "road": "A538 - Stamford New Rd",
-      "city": "Altrincham",
+      "road": "",
+      "city": "Trafford Park",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 7.0,
-      "reportRating": 2.0,
-      "point": "53.390804 -2.347453"
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.463234 -2.348855"
     },
     {
       "id": "58cd2b4f-223c-4097-ad13-a7dc31c77c6c",
@@ -116,6 +130,20 @@
       "point": "53.391032 -2.34721"
     },
     {
+      "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
+      "title": "alert",
+      "published": "Tue Dec 29 16:37:12 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A538 - Stamford New Rd",
+      "city": "Altrincham",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 2.0,
+      "point": "53.390804 -2.347453"
+    },
+    {
       "id": "0361603b-0002-4b25-9a26-a3d6fa9ec965",
       "title": "alert",
       "published": "Tue Dec 29 17:41:56 +0000 2026",
@@ -128,20 +156,6 @@
       "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.420086 -2.138725"
-    },
-    {
-      "id": "404d1b53-9245-4017-8cf4-613fbe298880",
-      "title": "alert",
-      "published": "Tue Dec 29 17:04:44 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A663 - Broadgate",
-      "city": "Chadderton",
-      "country": "UK",
-      "confidence": 2.0,
-      "reliability": 9.0,
-      "reportRating": 1.0,
-      "point": "53.527832 -2.160976"
     },
     {
       "id": "ed43a818-ed3a-45f5-81da-b934b5b46e12",
@@ -158,6 +172,34 @@
       "point": "53.527426 -2.159854"
     },
     {
+      "id": "404d1b53-9245-4017-8cf4-613fbe298880",
+      "title": "alert",
+      "published": "Tue Dec 29 17:04:44 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A663 - Broadgate",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 2.0,
+      "reliability": 9.0,
+      "reportRating": 1.0,
+      "point": "53.527832 -2.160976"
+    },
+    {
+      "id": "f7d64828-ce53-4450-8996-d3957e579fde",
+      "title": "alert",
+      "published": "Tue Dec 29 18:17:27 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A680 - Spotland Rd",
+      "city": "Rochdale",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 2.0,
+      "point": "53.620013 -2.166799"
+    },
+    {
       "id": "739fd570-e151-4848-bd0d-93bd88fb4cbc",
       "title": "alert",
       "published": "Tue Dec 29 18:03:50 +0000 2026",
@@ -166,24 +208,24 @@
       "road": "A56 - Dunham Rd",
       "city": "Altrincham",
       "country": "UK",
-      "confidence": 2.0,
+      "confidence": 4.0,
       "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.386709 -2.365643"
     },
     {
-      "id": "765ee699-b48f-4062-9686-08836e5c0609",
+      "id": "a68a2aac-7c65-48ae-8b29-f0aab7b1f643",
       "title": "alert",
-      "published": "Tue Dec 29 17:48:58 +0000 2026",
+      "published": "Tue Dec 29 18:20:33 +0000 2026",
       "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A555 (E)",
-      "city": "",
+      "subtype": "",
+      "road": "A34 (N) - Handforth Bypass",
+      "city": "Stockport",
       "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.354182 -2.194633"
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.367088 -2.209733"
     },
     {
       "id": "6078c777-7819-4e43-9fa8-750c006e8ba6",
@@ -198,20 +240,6 @@
       "reliability": 5.0,
       "reportRating": 0.0,
       "point": "53.390435 -2.350056"
-    },
-    {
-      "id": "8701beca-2635-4070-841e-801d6322c7ad",
-      "title": "alert",
-      "published": "Tue Dec 29 17:45:17 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A663 - Broadway",
-      "city": "Chadderton",
-      "country": "UK",
-      "confidence": 4.0,
-      "reliability": 10.0,
-      "reportRating": 3.0,
-      "point": "53.52695 -2.16025"
     },
     {
       "id": "0700ef85-431d-4f9b-b38b-7ed84272795d",
@@ -236,7 +264,7 @@
       "road": "M60 (CW)",
       "city": "",
       "country": "UK",
-      "confidence": 4.0,
+      "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.485033 -2.37611"
