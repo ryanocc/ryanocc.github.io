@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:55:48.375620+00:00",
+  "updatedAt": "2026-12-29T19:00:48.535424+00:00",
   "source": "Waze GeoRSS",
   "count": 12,
   "incidents": [
@@ -26,24 +26,10 @@
       "road": "",
       "city": "Chadderton",
       "country": "UK",
-      "confidence": 2.0,
+      "confidence": 3.0,
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.528263 -2.158263"
-    },
-    {
-      "id": "5a300463-9669-4513-84af-893a852cc44d",
-      "title": "alert",
-      "published": "Tue Dec 29 17:42:36 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A555 > Buxton",
-      "city": "",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.354839 -2.19631"
     },
     {
       "id": "0361603b-0002-4b25-9a26-a3d6fa9ec965",
@@ -60,6 +46,20 @@
       "point": "53.420086 -2.138725"
     },
     {
+      "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
+      "title": "alert",
+      "published": "Tue Dec 29 16:37:12 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A538 - Stamford New Rd",
+      "city": "Altrincham",
+      "country": "UK",
+      "confidence": 3.0,
+      "reliability": 10.0,
+      "reportRating": 2.0,
+      "point": "53.390804 -2.347453"
+    },
+    {
       "id": "58cd2b4f-223c-4097-ad13-a7dc31c77c6c",
       "title": "alert",
       "published": "Tue Dec 29 17:52:39 +0000 2026",
@@ -74,20 +74,6 @@
       "point": "53.391032 -2.34721"
     },
     {
-      "id": "a126ec3c-d816-4d99-a23d-c522001b5740",
-      "title": "alert",
-      "published": "Tue Dec 29 16:37:12 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A538 - Stamford New Rd",
-      "city": "Altrincham",
-      "country": "UK",
-      "confidence": 2.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.390804 -2.347453"
-    },
-    {
       "id": "0cc9d49e-d375-4992-8e2f-aa0c10209311",
       "title": "alert",
       "published": "Tue Dec 29 18:49:43 +0000 2026",
@@ -97,7 +83,7 @@
       "city": "Irwell Riverside",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 7.0,
+      "reliability": 9.0,
       "reportRating": 2.0,
       "point": "53.485134 -2.249987"
     },
@@ -144,18 +130,32 @@
       "point": "53.390435 -2.350056"
     },
     {
-      "id": "419380db-e7e0-4ae3-99bb-5399bc187cc5",
+      "id": "270084a8-a33a-4d71-bda0-e4b661332a4a",
       "title": "alert",
-      "published": "Tue Dec 29 18:36:35 +0000 2026",
+      "published": "Tue Dec 29 18:55:51 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
-      "road": "A56 - Peel Way",
-      "city": "Bury",
+      "road": "A577 - Mealhouse Ln",
+      "city": "Atherton",
       "country": "UK",
-      "confidence": 3.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.59688 -2.290992"
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.524497 -2.49047"
+    },
+    {
+      "id": "dea54fe8-ae58-4475-9808-695dfe8705c3",
+      "title": "alert",
+      "published": "Tue Dec 29 18:58:45 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A663 - Broadway",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 1.0,
+      "point": "53.528326 -2.158101"
     },
     {
       "id": "0700ef85-431d-4f9b-b38b-7ed84272795d",
