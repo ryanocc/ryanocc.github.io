@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T17:55:48.480197+00:00",
+  "updatedAt": "2026-12-29T18:00:48.458381+00:00",
   "source": "Waze GeoRSS",
-  "count": 15,
+  "count": 14,
   "incidents": [
     {
       "id": "d0e4773b-a068-4cbf-aa28-19089be79403",
@@ -55,37 +55,9 @@
       "city": "",
       "country": "UK",
       "confidence": 2.0,
-      "reliability": 9.0,
+      "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.354839 -2.19631"
-    },
-    {
-      "id": "299300af-5fb0-4198-a2db-d0a82b24e7ce",
-      "title": "alert",
-      "published": "Tue Dec 29 17:45:27 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "Edge Ln",
-      "city": "Droylsden",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 7.0,
-      "reportRating": 2.0,
-      "point": "53.478907 -2.165527"
-    },
-    {
-      "id": "528c889f-c68e-438f-86ac-3a293fe02c00",
-      "title": "alert",
-      "published": "Tue Dec 29 16:44:47 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "M60 (E & S)",
-      "city": "Chadderton",
-      "country": "UK",
-      "confidence": 4.0,
-      "reliability": 10.0,
-      "reportRating": 1.0,
-      "point": "53.527262 -2.159609"
     },
     {
       "id": "726e6fb8-4827-4bc8-af32-831736b64435",
@@ -102,6 +74,20 @@
       "point": "53.596723 -2.136534"
     },
     {
+      "id": "528c889f-c68e-438f-86ac-3a293fe02c00",
+      "title": "alert",
+      "published": "Tue Dec 29 16:44:47 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M60 (E & S)",
+      "city": "Chadderton",
+      "country": "UK",
+      "confidence": 4.0,
+      "reliability": 10.0,
+      "reportRating": 1.0,
+      "point": "53.527262 -2.159609"
+    },
+    {
       "id": "0361603b-0002-4b25-9a26-a3d6fa9ec965",
       "title": "alert",
       "published": "Tue Dec 29 17:41:56 +0000 2026",
@@ -110,8 +96,8 @@
       "road": "A560 - Crookilley Way",
       "city": "Stockport",
       "country": "UK",
-      "confidence": 2.0,
-      "reliability": 9.0,
+      "confidence": 3.0,
+      "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.420086 -2.138725"
     },
@@ -166,8 +152,8 @@
       "road": "A555 (E)",
       "city": "",
       "country": "UK",
-      "confidence": 2.0,
-      "reliability": 9.0,
+      "confidence": 3.0,
+      "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.354562 -2.195837"
     },
@@ -180,8 +166,8 @@
       "road": "A555 (W)",
       "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 2.0,
+      "reliability": 9.0,
       "reportRating": 0.0,
       "point": "53.349881 -2.168009"
     },
@@ -195,7 +181,7 @@
       "city": "Chadderton",
       "country": "UK",
       "confidence": 2.0,
-      "reliability": 9.0,
+      "reliability": 10.0,
       "reportRating": 3.0,
       "point": "53.52695 -2.16025"
     },
