@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T16:10:48.773476+00:00",
+  "updatedAt": "2026-12-30T16:15:48.712756+00:00",
   "source": "Waze GeoRSS",
-  "count": 2,
+  "count": 3,
   "incidents": [
     {
       "id": "7373afbb-ca00-48bf-ac32-49483e180d18",
@@ -30,6 +30,20 @@
       "reliability": 5.0,
       "reportRating": 0.0,
       "point": "53.445665 -2.314136"
+    },
+    {
+      "id": "f3a5d4c3-685a-45cc-b248-a0414dd43e15",
+      "title": "alert",
+      "published": "Wed Dec 30 16:15:19 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A5103 (N) - Princess Rd",
+      "city": "Moss Side",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 2.0,
+      "point": "53.457498 -2.245224"
     }
   ]
 }
