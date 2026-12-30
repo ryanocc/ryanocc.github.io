@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-30T16:35:48.746668+00:00",
+  "updatedAt": "2026-12-30T16:40:48.759201+00:00",
   "source": "Waze GeoRSS",
-  "count": 3,
+  "count": 6,
   "incidents": [
+    {
+      "id": "f5cd34ea-9489-4a28-948d-1519bd8194d7",
+      "title": "alert",
+      "published": "Wed Dec 30 16:39:49 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.382677 -2.254397"
+    },
     {
       "id": "845dcd9f-93f5-4a08-8b30-b620ea8ae08f",
       "title": "alert",
@@ -32,6 +46,20 @@
       "point": "53.506438 -2.255078"
     },
     {
+      "id": "613ab30e-d34e-4c39-b49f-273ecceda70e",
+      "title": "alert",
+      "published": "Wed Dec 30 16:38:25 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A5103 - Princess Parkway",
+      "city": "",
+      "country": "UK",
+      "confidence": 2.0,
+      "reliability": 9.0,
+      "reportRating": 4.0,
+      "point": "53.403021 -2.267906"
+    },
+    {
       "id": "d81a0125-24df-41a5-b450-87afa861d10c",
       "title": "alert",
       "published": "Wed Dec 30 16:34:32 +0000 2026",
@@ -40,10 +68,24 @@
       "road": "M56 (E)",
       "city": "",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 8.0,
+      "confidence": 5.0,
+      "reliability": 10.0,
       "reportRating": 4.0,
-      "point": "53.390061 -2.273688"
+      "point": "53.387607 -2.27486"
+    },
+    {
+      "id": "e0a97211-2743-470a-af8d-6f15e6a980b0",
+      "title": "alert",
+      "published": "Wed Dec 30 16:39:02 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M56 (E)",
+      "city": "",
+      "country": "UK",
+      "confidence": 3.0,
+      "reliability": 10.0,
+      "reportRating": 1.0,
+      "point": "53.386359 -2.275467"
     }
   ]
 }
