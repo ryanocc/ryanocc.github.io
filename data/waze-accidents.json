@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T15:30:48.791239+00:00",
+  "updatedAt": "2026-12-30T15:35:48.896171+00:00",
   "source": "Waze GeoRSS",
-  "count": 3,
+  "count": 4,
   "incidents": [
     {
       "id": "10c2aef8-6786-448f-88fc-8fe4893031e3",
@@ -32,6 +32,20 @@
       "point": "53.474655 -2.27009"
     },
     {
+      "id": "97d0c277-dd0d-47de-b34a-ef54cca4f6ec",
+      "title": "alert",
+      "published": "Wed Dec 30 15:34:13 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.5232 -2.284043"
+    },
+    {
       "id": "7ef53c2a-1c66-496c-a348-ae960d0b57dc",
       "title": "alert",
       "published": "Wed Dec 30 15:23:39 +0000 2026",
@@ -41,7 +55,7 @@
       "city": "Hulme",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 9.0,
+      "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.462703 -2.246213"
     }
