@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T23:20:48.806383+00:00",
+  "updatedAt": "2026-12-30T23:25:48.750444+00:00",
   "source": "Waze GeoRSS",
-  "count": 3,
+  "count": 4,
   "incidents": [
     {
       "id": "db6c157a-4e56-4ee8-a93f-901841d318d1",
@@ -41,9 +41,23 @@
       "city": "",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 7.0,
+      "reliability": 8.0,
       "reportRating": 1.0,
       "point": "53.470677 -2.247806"
+    },
+    {
+      "id": "268150a5-7079-45b4-af31-6fa7b4c7366d",
+      "title": "alert",
+      "published": "Wed Dec 30 23:24:24 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "Manchester",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.470486 -2.246689"
     }
   ]
 }
