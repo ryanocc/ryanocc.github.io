@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T10:25:48.721715+00:00",
+  "updatedAt": "2026-12-30T10:30:48.804478+00:00",
   "source": "Waze GeoRSS",
-  "count": 3,
+  "count": 6,
   "incidents": [
     {
       "id": "8b15f108-4783-426b-8ed0-799d7781a6c8",
@@ -32,6 +32,34 @@
       "point": "53.588938 -2.456539"
     },
     {
+      "id": "b4a03c59-05a9-4493-a5aa-96dbf336d31e",
+      "title": "alert",
+      "published": "Wed Dec 30 10:30:17 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A57 > Irlam",
+      "city": "",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.47709 -2.373631"
+    },
+    {
+      "id": "8936deb2-25e6-48ed-94af-ebe730bddb16",
+      "title": "alert",
+      "published": "Wed Dec 30 10:27:42 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "B6292 - Higher Ainsworth Rd",
+      "city": "Radcliffe",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.576794 -2.340183"
+    },
+    {
       "id": "08b12926-984c-490f-975e-62ea43ae1d65",
       "title": "alert",
       "published": "Wed Dec 30 09:29:04 +0000 2026",
@@ -40,10 +68,24 @@
       "road": "A57 - Cadishead Way",
       "city": "Irlam",
       "country": "UK",
-      "confidence": 3.0,
+      "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.452198 -2.405309"
+    },
+    {
+      "id": "6a423860-fdcd-4d26-946e-9cc4b4885471",
+      "title": "alert",
+      "published": "Wed Dec 30 10:27:30 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "M60 (ACW)",
+      "city": "",
+      "country": "UK",
+      "confidence": 4.0,
+      "reliability": 10.0,
+      "reportRating": 5.0,
+      "point": "53.476949 -2.373877"
     }
   ]
 }
