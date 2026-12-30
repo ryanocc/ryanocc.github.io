@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:50:48.792152+00:00",
+  "updatedAt": "2026-12-30T22:55:48.752242+00:00",
   "source": "Waze GeoRSS",
   "count": 5,
   "incidents": [
@@ -46,20 +46,6 @@
       "point": "53.464872 -2.284382"
     },
     {
-      "id": "b3430f8b-b2c8-42e8-bc59-c61ae7eca2d6",
-      "title": "alert",
-      "published": "Wed Dec 30 21:10:57 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A6045 - Heywood Old Rd",
-      "city": "Bowlee",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 3.0,
-      "point": "53.551989 -2.236509"
-    },
-    {
       "id": "c1b218ca-c7b3-4ec3-a309-a9b329dce178",
       "title": "alert",
       "published": "Wed Dec 30 20:57:16 +0000 2026",
@@ -69,9 +55,23 @@
       "city": "Bowlee",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 8.0,
+      "reliability": 9.0,
       "reportRating": 0.0,
       "point": "53.551108 -2.236152"
+    },
+    {
+      "id": "b3430f8b-b2c8-42e8-bc59-c61ae7eca2d6",
+      "title": "alert",
+      "published": "Wed Dec 30 21:10:57 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A6045 - Heywood Old Rd",
+      "city": "Bowlee",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 7.0,
+      "reportRating": 3.0,
+      "point": "53.551989 -2.236509"
     }
   ]
 }
