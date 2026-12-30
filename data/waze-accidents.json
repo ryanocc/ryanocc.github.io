@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T17:40:48.712822+00:00",
+  "updatedAt": "2026-12-30T17:45:48.859040+00:00",
   "source": "Waze GeoRSS",
-  "count": 8,
+  "count": 6,
   "incidents": [
     {
       "id": "f5cd34ea-9489-4a28-948d-1519bd8194d7",
@@ -60,48 +60,6 @@
       "point": "53.406874 -2.268364"
     },
     {
-      "id": "3d3320fa-ebbc-450a-9e82-c2ced1aee1d2",
-      "title": "alert",
-      "published": "Wed Dec 30 17:13:10 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A57 - Liverpool Rd",
-      "city": "Irlam",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 3.0,
-      "point": "53.459525 -2.399995"
-    },
-    {
-      "id": "a76bc82f-41e9-48df-9276-ca525fb614b5",
-      "title": "alert",
-      "published": "Wed Dec 30 16:43:48 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A58 - Bury Rd",
-      "city": "Breightmet",
-      "country": "UK",
-      "confidence": 1.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.580716 -2.397113"
-    },
-    {
-      "id": "0bed6f9c-b658-4039-bafe-66d733dd56e8",
-      "title": "alert",
-      "published": "Wed Dec 30 17:40:06 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "M56 (E)",
-      "city": "",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 1.0,
-      "point": "53.382653 -2.277586"
-    },
-    {
       "id": "4498f12f-8497-490a-af5a-e775076d778b",
       "title": "alert",
       "published": "Wed Dec 30 17:16:14 +0000 2026",
@@ -114,6 +72,20 @@
       "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.399225 -2.268967"
+    },
+    {
+      "id": "0bed6f9c-b658-4039-bafe-66d733dd56e8",
+      "title": "alert",
+      "published": "Wed Dec 30 17:40:06 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M56 (E)",
+      "city": "",
+      "country": "UK",
+      "confidence": 5.0,
+      "reliability": 10.0,
+      "reportRating": 1.0,
+      "point": "53.382653 -2.277586"
     }
   ]
 }
