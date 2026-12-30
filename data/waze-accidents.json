@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T13:20:48.793759+00:00",
+  "updatedAt": "2026-12-30T13:25:48.750389+00:00",
   "source": "Waze GeoRSS",
-  "count": 5,
+  "count": 6,
   "incidents": [
     {
       "id": "5d7a6415-71d6-4e2e-bcc7-f4c758a45204",
@@ -68,10 +68,24 @@
       "road": "A57(M) > Ring Road",
       "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 4.0,
+      "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.473259 -2.231731"
+    },
+    {
+      "id": "24f88d8c-1fb6-497b-af42-d5d577b97f93",
+      "title": "alert",
+      "published": "Wed Dec 30 13:21:15 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A580 - East Lancashire Rd",
+      "city": "",
+      "country": "UK",
+      "confidence": 2.0,
+      "reliability": 10.0,
+      "reportRating": 1.0,
+      "point": "53.471108 -2.623908"
     }
   ]
 }
