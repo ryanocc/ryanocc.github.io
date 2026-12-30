@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:10:48.787674+00:00",
+  "updatedAt": "2026-12-30T17:15:48.772815+00:00",
   "source": "Waze GeoRSS",
   "count": 7,
   "incidents": [
@@ -46,6 +46,34 @@
       "point": "53.386099 -2.275672"
     },
     {
+      "id": "37812487-183f-4450-b749-aa436b35601b",
+      "title": "alert",
+      "published": "Wed Dec 30 17:12:56 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "B5167 - Wythenshawe Rd",
+      "city": "Northern Moor",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 2.0,
+      "point": "53.406874 -2.268364"
+    },
+    {
+      "id": "3d3320fa-ebbc-450a-9e82-c2ced1aee1d2",
+      "title": "alert",
+      "published": "Wed Dec 30 17:13:10 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A57 - Liverpool Rd",
+      "city": "Irlam",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 3.0,
+      "point": "53.459525 -2.399995"
+    },
+    {
       "id": "a76bc82f-41e9-48df-9276-ca525fb614b5",
       "title": "alert",
       "published": "Wed Dec 30 16:43:48 +0000 2026",
@@ -72,34 +100,6 @@
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.580725 -2.396464"
-    },
-    {
-      "id": "cf25d70b-9b20-4ed5-8b30-350c0c6c418e",
-      "title": "alert",
-      "published": "Wed Dec 30 17:07:48 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A57 - Hyde Rd",
-      "city": "Mottram in Longdendale",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
-      "reportRating": 0.0,
-      "point": "53.455662 -2.020728"
-    },
-    {
-      "id": "3435874c-3e87-48f5-89d5-fbc317760d38",
-      "title": "alert",
-      "published": "Wed Dec 30 17:00:23 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "M56 (E)",
-      "city": "",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 4.0,
-      "point": "53.38625 -2.275525"
     }
   ]
 }
