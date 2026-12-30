@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T17:20:48.731765+00:00",
+  "updatedAt": "2026-12-30T17:25:48.871604+00:00",
   "source": "Waze GeoRSS",
-  "count": 7,
+  "count": 8,
   "incidents": [
     {
       "id": "f5cd34ea-9489-4a28-948d-1519bd8194d7",
@@ -41,7 +41,7 @@
       "city": "Northern Moor",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 7.0,
+      "reliability": 9.0,
       "reportRating": 2.0,
       "point": "53.406874 -2.268364"
     },
@@ -54,8 +54,8 @@
       "road": "A57 - Liverpool Rd",
       "city": "Irlam",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 7.0,
+      "confidence": 3.0,
+      "reliability": 10.0,
       "reportRating": 3.0,
       "point": "53.459525 -2.399995"
     },
@@ -86,6 +86,20 @@
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.580725 -2.396464"
+    },
+    {
+      "id": "32f5be97-9925-407b-b9e6-9ea7c50ac5fb",
+      "title": "alert",
+      "published": "Wed Dec 30 17:23:39 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "M56 (E)",
+      "city": "",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.376477 -2.285069"
     },
     {
       "id": "4498f12f-8497-490a-af5a-e775076d778b",
