@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:50:48.937895+00:00",
+  "updatedAt": "2026-12-30T20:55:48.775884+00:00",
   "source": "Waze GeoRSS",
   "count": 4,
   "incidents": [
@@ -26,10 +26,24 @@
       "road": "Enterprise Way",
       "city": "Manchester Airport",
       "country": "UK",
-      "confidence": 2.0,
+      "confidence": 4.0,
       "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.368626 -2.275439"
+    },
+    {
+      "id": "d63d057a-c35e-47d2-848e-97097abe9021",
+      "title": "alert",
+      "published": "Wed Dec 30 20:53:16 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A6045 - Heywood Old Rd",
+      "city": "Bowlee",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 1.0,
+      "point": "53.550995 -2.236095"
     },
     {
       "id": "91c10870-0cc4-4ef1-bc11-24bca30b203c",
@@ -41,23 +55,9 @@
       "city": "Bowlee",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 9.0,
-      "reportRating": 1.0,
-      "point": "53.553824 -2.237297"
-    },
-    {
-      "id": "c654cd82-53ac-48dd-9676-4a9384c14f48",
-      "title": "alert",
-      "published": "Wed Dec 30 20:45:21 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "M62 (E)",
-      "city": "",
-      "country": "UK",
-      "confidence": 4.0,
       "reliability": 10.0,
       "reportRating": 1.0,
-      "point": "53.568461 -2.230025"
+      "point": "53.553824 -2.237297"
     }
   ]
 }
