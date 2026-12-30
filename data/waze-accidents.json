@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T10:45:48.807758+00:00",
+  "updatedAt": "2026-12-30T10:50:48.796895+00:00",
   "source": "Waze GeoRSS",
-  "count": 7,
+  "count": 8,
   "incidents": [
     {
       "id": "8b15f108-4783-426b-8ed0-799d7781a6c8",
@@ -30,6 +30,20 @@
       "reliability": 6.0,
       "reportRating": 0.0,
       "point": "53.451041 -2.374144"
+    },
+    {
+      "id": "d48397b3-503c-43fc-9f6d-05dff4826ca2",
+      "title": "alert",
+      "published": "Wed Dec 30 10:49:24 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.56385 -2.320485"
     },
     {
       "id": "b4a03c59-05a9-4493-a5aa-96dbf336d31e",
@@ -82,8 +96,8 @@
       "road": "M6 (S)",
       "city": "",
       "country": "UK",
-      "confidence": 2.0,
-      "reliability": 9.0,
+      "confidence": 5.0,
+      "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.413726 -2.537873"
     },
