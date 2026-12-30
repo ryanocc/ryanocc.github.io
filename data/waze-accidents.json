@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T15:05:48.818247+00:00",
+  "updatedAt": "2026-12-30T15:10:48.856295+00:00",
   "source": "Waze GeoRSS",
-  "count": 4,
+  "count": 5,
   "incidents": [
     {
       "id": "10c2aef8-6786-448f-88fc-8fe4893031e3",
@@ -54,10 +54,24 @@
       "road": "",
       "city": "Trafford Park",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 7.0,
+      "confidence": 1.0,
+      "reliability": 9.0,
       "reportRating": 2.0,
       "point": "53.461931 -2.339496"
+    },
+    {
+      "id": "9eaa293b-477c-49ea-b56b-9bfcacbee018",
+      "title": "alert",
+      "published": "Wed Dec 30 15:05:54 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A555 (W)",
+      "city": "",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 1.0,
+      "point": "53.349975 -2.169078"
     }
   ]
 }
