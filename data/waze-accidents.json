@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T17:25:48.871604+00:00",
+  "updatedAt": "2026-12-30T17:30:48.766830+00:00",
   "source": "Waze GeoRSS",
-  "count": 8,
+  "count": 7,
   "incidents": [
     {
       "id": "f5cd34ea-9489-4a28-948d-1519bd8194d7",
@@ -40,8 +40,8 @@
       "road": "B5167 - Wythenshawe Rd",
       "city": "Northern Moor",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 9.0,
+      "confidence": 2.0,
+      "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.406874 -2.268364"
     },
@@ -54,7 +54,7 @@
       "road": "A57 - Liverpool Rd",
       "city": "Irlam",
       "country": "UK",
-      "confidence": 3.0,
+      "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 3.0,
       "point": "53.459525 -2.399995"
@@ -74,20 +74,6 @@
       "point": "53.580716 -2.397113"
     },
     {
-      "id": "c9ded9e6-6ece-4fa8-a3d4-686ea439fcc8",
-      "title": "alert",
-      "published": "Wed Dec 30 16:47:01 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A58 - Bury Rd",
-      "city": "Breightmet",
-      "country": "UK",
-      "confidence": 3.0,
-      "reliability": 10.0,
-      "reportRating": 1.0,
-      "point": "53.580725 -2.396464"
-    },
-    {
       "id": "32f5be97-9925-407b-b9e6-9ea7c50ac5fb",
       "title": "alert",
       "published": "Wed Dec 30 17:23:39 +0000 2026",
@@ -96,8 +82,8 @@
       "road": "M56 (E)",
       "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 5.0,
+      "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.376477 -2.285069"
     },
@@ -113,7 +99,7 @@
       "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 2.0,
-      "point": "53.398845 -2.26895"
+      "point": "53.399225 -2.268967"
     }
   ]
 }
