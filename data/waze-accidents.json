@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-30T13:15:48.770027+00:00",
+  "updatedAt": "2026-12-30T13:20:48.793759+00:00",
   "source": "Waze GeoRSS",
-  "count": 4,
+  "count": 5,
   "incidents": [
+    {
+      "id": "5d7a6415-71d6-4e2e-bcc7-f4c758a45204",
+      "title": "alert",
+      "published": "Wed Dec 30 13:16:18 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.416553 -2.310937"
+    },
     {
       "id": "3bd0e749-9104-449b-b315-41f1f151a2c6",
       "title": "alert",
@@ -46,18 +60,18 @@
       "point": "53.528473 -2.130937"
     },
     {
-      "id": "ae26a90f-0272-4144-b6e1-3e87025e7a99",
+      "id": "7bda714e-3d9a-4523-8d7b-4a29f2c1f677",
       "title": "alert",
-      "published": "Wed Dec 30 13:02:11 +0000 2026",
+      "published": "Wed Dec 30 13:20:22 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
       "road": "A57(M) > Ring Road",
       "city": "",
       "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 1.0,
-      "point": "53.473576 -2.230762"
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.473259 -2.231731"
     }
   ]
 }
