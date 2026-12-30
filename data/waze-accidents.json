@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T01:40:48.697426+00:00",
+  "updatedAt": "2026-12-30T01:45:48.744595+00:00",
   "source": "Waze GeoRSS",
-  "count": 1,
+  "count": 2,
   "incidents": [
     {
       "id": "5038173a-5a65-44f1-bfd0-008abe63c2bf",
@@ -16,6 +16,20 @@
       "reliability": 6.0,
       "reportRating": 0.0,
       "point": "53.649655 -1.949391"
+    },
+    {
+      "id": "a2f97ecd-7dac-485a-8737-342498597557",
+      "title": "alert",
+      "published": "Wed Dec 30 01:42:45 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A580 - East Lancashire Rd",
+      "city": "",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 2.0,
+      "point": "53.480858 -2.498288"
     }
   ]
 }
