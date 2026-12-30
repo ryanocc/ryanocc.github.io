@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-30T20:25:48.788671+00:00",
+  "updatedAt": "2026-12-30T20:30:48.711462+00:00",
   "source": "Waze GeoRSS",
   "count": 2,
   "incidents": [
+    {
+      "id": "6cd75d53-7b02-4e4d-8b46-c90e983ef485",
+      "title": "alert",
+      "published": "Wed Dec 30 20:30:20 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "Hey St",
+      "city": "Spring View",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.526471 -2.610466"
+    },
     {
       "id": "82a20168-12be-46e0-b9de-d911e5c82fbf",
       "title": "alert",
@@ -12,24 +26,10 @@
       "road": "Enterprise Way",
       "city": "Manchester Airport",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 1.0,
+      "reliability": 7.0,
       "reportRating": 2.0,
       "point": "53.368626 -2.275439"
-    },
-    {
-      "id": "60fc7b7c-069c-489f-87e0-b04555d4610c",
-      "title": "alert",
-      "published": "Wed Dec 30 20:16:03 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A635 - Park Parade",
-      "city": "Ashton-under-Lyne",
-      "country": "UK",
-      "confidence": 2.0,
-      "reliability": 10.0,
-      "reportRating": 4.0,
-      "point": "53.487276 -2.088714"
     }
   ]
 }
