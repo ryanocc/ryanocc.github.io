@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-30T16:20:48.822117+00:00",
+  "updatedAt": "2026-12-30T16:25:48.785318+00:00",
   "source": "Waze GeoRSS",
   "count": 3,
   "incidents": [
+    {
+      "id": "845dcd9f-93f5-4a08-8b30-b620ea8ae08f",
+      "title": "alert",
+      "published": "Wed Dec 30 16:23:36 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.42648 -2.243716"
+    },
     {
       "id": "7373afbb-ca00-48bf-ac32-49483e180d18",
       "title": "alert",
@@ -26,24 +40,10 @@
       "road": "B5213 - Urmston Ln",
       "city": "Stretford",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 7.0,
+      "confidence": 0.0,
+      "reliability": 8.0,
       "reportRating": 0.0,
       "point": "53.445665 -2.314136"
-    },
-    {
-      "id": "f3a5d4c3-685a-45cc-b248-a0414dd43e15",
-      "title": "alert",
-      "published": "Wed Dec 30 16:15:19 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A5103 (N) - Princess Rd",
-      "city": "Moss Side",
-      "country": "UK",
-      "confidence": 4.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.457498 -2.245224"
     }
   ]
 }
