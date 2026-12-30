@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T21:40:48.762358+00:00",
+  "updatedAt": "2026-12-30T21:45:48.716935+00:00",
   "source": "Waze GeoRSS",
-  "count": 5,
+  "count": 7,
   "incidents": [
     {
       "id": "6cd75d53-7b02-4e4d-8b46-c90e983ef485",
@@ -16,6 +16,20 @@
       "reliability": 7.0,
       "reportRating": 0.0,
       "point": "53.526471 -2.610466"
+    },
+    {
+      "id": "510eaa3e-c09c-4f2f-9238-d309aed6184e",
+      "title": "alert",
+      "published": "Wed Dec 30 21:40:58 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "Trafford Park",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.464872 -2.284382"
     },
     {
       "id": "c1b218ca-c7b3-4ec3-a309-a9b329dce178",
@@ -60,6 +74,20 @@
       "point": "53.551989 -2.236509"
     },
     {
+      "id": "ea9efe53-03bf-4cc0-9b1e-1f3cc4ee21fb",
+      "title": "alert",
+      "published": "Wed Dec 30 21:41:46 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "M62 (W)",
+      "city": "",
+      "country": "UK",
+      "confidence": 3.0,
+      "reliability": 10.0,
+      "reportRating": 0.0,
+      "point": "53.566599 -2.233949"
+    },
+    {
       "id": "ca4c60d6-790d-4542-ab0e-8363c3a9ef55",
       "title": "alert",
       "published": "Wed Dec 30 21:38:31 +0000 2026",
@@ -69,7 +97,7 @@
       "city": "",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 7.0,
+      "reliability": 8.0,
       "reportRating": 0.0,
       "point": "53.590546 -2.144814"
     }
