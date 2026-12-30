@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T15:20:48.771874+00:00",
+  "updatedAt": "2026-12-30T15:25:48.803077+00:00",
   "source": "Waze GeoRSS",
-  "count": 3,
+  "count": 5,
   "incidents": [
     {
       "id": "10c2aef8-6786-448f-88fc-8fe4893031e3",
@@ -44,6 +44,34 @@
       "reliability": 5.0,
       "reportRating": 2.0,
       "point": "53.474655 -2.27009"
+    },
+    {
+      "id": "7ef53c2a-1c66-496c-a348-ae960d0b57dc",
+      "title": "alert",
+      "published": "Wed Dec 30 15:23:39 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "Greenheys Ln W",
+      "city": "Hulme",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 2.0,
+      "point": "53.462703 -2.246213"
+    },
+    {
+      "id": "9d9329bd-a595-4a60-bf91-5be8572777c8",
+      "title": "alert",
+      "published": "Wed Dec 30 15:24:00 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M66 (S)",
+      "city": "",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.578551 -2.271367"
     }
   ]
 }
