@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T17:00:48.866859+00:00",
+  "updatedAt": "2026-12-30T17:05:49.850205+00:00",
   "source": "Waze GeoRSS",
-  "count": 7,
+  "count": 8,
   "incidents": [
     {
       "id": "f5cd34ea-9489-4a28-948d-1519bd8194d7",
@@ -40,10 +40,24 @@
       "road": "M56 > Manchester",
       "city": "",
       "country": "UK",
-      "confidence": 4.0,
+      "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 3.0,
       "point": "53.386099 -2.275672"
+    },
+    {
+      "id": "109bdb16-f6a5-4d17-8a71-63e34ff1a7ba",
+      "title": "alert",
+      "published": "Wed Dec 30 17:03:16 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A5103 - Princess Parkway",
+      "city": "",
+      "country": "UK",
+      "confidence": 5.0,
+      "reliability": 10.0,
+      "reportRating": 2.0,
+      "point": "53.401658 -2.268532"
     },
     {
       "id": "0ede6bf8-1f83-415f-8137-a71c0a0c5fea",
@@ -54,8 +68,8 @@
       "road": "A5103 - Princess Parkway",
       "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 5.0,
+      "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.403156 -2.267861"
     },
@@ -96,8 +110,8 @@
       "road": "M56 (E)",
       "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 4.0,
+      "reliability": 10.0,
       "reportRating": 4.0,
       "point": "53.38625 -2.275525"
     }
