@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-30T14:25:48.855872+00:00",
+  "updatedAt": "2026-12-30T14:30:48.739705+00:00",
   "source": "Waze GeoRSS",
-  "count": 8,
+  "count": 9,
   "incidents": [
+    {
+      "id": "10c2aef8-6786-448f-88fc-8fe4893031e3",
+      "title": "alert",
+      "published": "Wed Dec 30 14:30:04 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.422195 -2.540896"
+    },
     {
       "id": "c85b7b05-5136-4982-86f6-8f4ecac6459d",
       "title": "alert",
@@ -46,18 +60,18 @@
       "point": "53.528473 -2.130937"
     },
     {
-      "id": "64e5710a-63ff-4cc3-8381-f9d767a5ad74",
+      "id": "fccc53b9-25f8-4fe2-b761-3a2921c6d62b",
       "title": "alert",
-      "published": "Wed Dec 30 14:18:29 +0000 2026",
+      "published": "Wed Dec 30 14:29:55 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
       "road": "A57(M) > Ring Road",
       "city": "",
       "country": "UK",
-      "confidence": 2.0,
-      "reliability": 10.0,
-      "reportRating": 0.0,
-      "point": "53.473477 -2.231068"
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 1.0,
+      "point": "53.47343 -2.231215"
     },
     {
       "id": "8b6d6a3c-d2d2-4b30-af6e-cbe2e3233e00",
@@ -82,7 +96,7 @@
       "road": "A5103 - Princess Rd",
       "city": "",
       "country": "UK",
-      "confidence": 3.0,
+      "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 3.0,
       "point": "53.423577 -2.257536"
