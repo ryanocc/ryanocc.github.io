@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-30T18:15:48.834320+00:00",
+  "updatedAt": "2026-12-30T18:20:48.893011+00:00",
   "source": "Waze GeoRSS",
   "count": 2,
   "incidents": [
+    {
+      "id": "3d55a95c-a69a-4f81-8794-445250ed0db4",
+      "title": "alert",
+      "published": "Wed Dec 30 18:16:03 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "Lymm",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.376948 -2.472515"
+    },
     {
       "id": "9c7be876-1f73-4ae8-b9a0-a8b7617ec1f4",
       "title": "alert",
@@ -16,20 +30,6 @@
       "reliability": 5.0,
       "reportRating": 1.0,
       "point": "53.454473 -2.197121"
-    },
-    {
-      "id": "7ed5bccf-898d-4ddd-be6b-721f3ada34c1",
-      "title": "alert",
-      "published": "Wed Dec 30 18:00:51 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "M56 (E)",
-      "city": "",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 0.0,
-      "point": "53.383448 -2.277109"
     }
   ]
 }
