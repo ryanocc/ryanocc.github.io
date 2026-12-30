@@ -1,49 +1,21 @@
 {
-  "updatedAt": "2026-12-30T16:00:48.785948+00:00",
+  "updatedAt": "2026-12-30T16:05:48.692203+00:00",
   "source": "Waze GeoRSS",
-  "count": 5,
+  "count": 2,
   "incidents": [
     {
-      "id": "10c2aef8-6786-448f-88fc-8fe4893031e3",
+      "id": "7373afbb-ca00-48bf-ac32-49483e180d18",
       "title": "alert",
-      "published": "Wed Dec 30 14:30:04 +0000 2026",
+      "published": "Wed Dec 30 16:05:09 +0000 2026",
       "type": "ACCIDENT",
-      "subtype": "",
-      "road": "",
-      "city": "",
-      "country": "",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "Carnarvon St",
+      "city": "Higher Broughton",
+      "country": "UK",
       "confidence": 0.0,
-      "reliability": 6.0,
+      "reliability": 5.0,
       "reportRating": 0.0,
-      "point": "53.422195 -2.540896"
-    },
-    {
-      "id": "4f73e691-e204-4a0e-b8ea-d63abd0c86de",
-      "title": "alert",
-      "published": "Wed Dec 30 15:43:32 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "",
-      "city": "",
-      "country": "",
-      "confidence": 0.0,
-      "reliability": 7.0,
-      "reportRating": 0.0,
-      "point": "53.468353 -2.342995"
-    },
-    {
-      "id": "97d0c277-dd0d-47de-b34a-ef54cca4f6ec",
-      "title": "alert",
-      "published": "Wed Dec 30 15:34:13 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "",
-      "city": "",
-      "country": "",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 0.0,
-      "point": "53.5232 -2.284043"
+      "point": "53.506438 -2.255078"
     },
     {
       "id": "cc8817cc-8aea-48ee-87fc-7e1754865d6b",
@@ -58,20 +30,6 @@
       "reliability": 5.0,
       "reportRating": 0.0,
       "point": "53.445665 -2.314136"
-    },
-    {
-      "id": "7d679aba-b84f-4db7-af6d-163856f7c65c",
-      "title": "alert",
-      "published": "Wed Dec 30 15:56:32 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A5181 - Barton Rd",
-      "city": "Stretford",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 2.0,
-      "point": "53.445763 -2.313884"
     }
   ]
 }
