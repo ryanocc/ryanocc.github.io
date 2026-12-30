@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T14:35:48.787676+00:00",
+  "updatedAt": "2026-12-30T14:40:49.369383+00:00",
   "source": "Waze GeoRSS",
-  "count": 8,
+  "count": 7,
   "incidents": [
     {
       "id": "10c2aef8-6786-448f-88fc-8fe4893031e3",
@@ -16,6 +16,20 @@
       "reliability": 6.0,
       "reportRating": 0.0,
       "point": "53.422195 -2.540896"
+    },
+    {
+      "id": "cac4b986-dbc3-4145-8146-23c350ad15c3",
+      "title": "alert",
+      "published": "Wed Dec 30 14:40:17 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.452056 -2.35108"
     },
     {
       "id": "c85b7b05-5136-4982-86f6-8f4ecac6459d",
@@ -54,7 +68,7 @@
       "road": "A57(M) > Ring Road",
       "city": "",
       "country": "UK",
-      "confidence": 2.0,
+      "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.47343 -2.231215"
@@ -86,34 +100,6 @@
       "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.398662 -2.310795"
-    },
-    {
-      "id": "d422f119-0b49-488b-9678-e4af4e158aef",
-      "title": "alert",
-      "published": "Wed Dec 30 14:20:56 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A5103 - Princess Rd",
-      "city": "",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 3.0,
-      "point": "53.423577 -2.257536"
-    },
-    {
-      "id": "e6564e02-542a-411a-8e1b-7089762a4e32",
-      "title": "alert",
-      "published": "Wed Dec 30 14:25:32 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "A58 - Crompton Way",
-      "city": "Bolton",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 1.0,
-      "point": "53.597037 -2.41097"
     }
   ]
 }
