@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T16:55:48.774504+00:00",
+  "updatedAt": "2026-12-30T17:00:48.866859+00:00",
   "source": "Waze GeoRSS",
-  "count": 9,
+  "count": 7,
   "incidents": [
     {
       "id": "f5cd34ea-9489-4a28-948d-1519bd8194d7",
@@ -16,20 +16,6 @@
       "reliability": 6.0,
       "reportRating": 0.0,
       "point": "53.382677 -2.254397"
-    },
-    {
-      "id": "845dcd9f-93f5-4a08-8b30-b620ea8ae08f",
-      "title": "alert",
-      "published": "Wed Dec 30 16:23:36 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "",
-      "city": "",
-      "country": "",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 0.0,
-      "point": "53.42648 -2.243716"
     },
     {
       "id": "7373afbb-ca00-48bf-ac32-49483e180d18",
@@ -54,38 +40,24 @@
       "road": "M56 > Manchester",
       "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
+      "confidence": 4.0,
+      "reliability": 10.0,
       "reportRating": 3.0,
       "point": "53.386099 -2.275672"
     },
     {
-      "id": "dfe17dec-9d27-4933-87d5-4d8a9c97a6e7",
+      "id": "0ede6bf8-1f83-415f-8137-a71c0a0c5fea",
       "title": "alert",
-      "published": "Wed Dec 30 16:43:28 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A5102 > Bramhall",
-      "city": "",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 7.0,
-      "reportRating": 0.0,
-      "point": "53.350099 -2.164822"
-    },
-    {
-      "id": "613ab30e-d34e-4c39-b49f-273ecceda70e",
-      "title": "alert",
-      "published": "Wed Dec 30 16:38:25 +0000 2026",
+      "published": "Wed Dec 30 17:00:38 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
       "road": "A5103 - Princess Parkway",
       "city": "",
       "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 4.0,
-      "point": "53.403021 -2.267906"
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 2.0,
+      "point": "53.403156 -2.267861"
     },
     {
       "id": "a76bc82f-41e9-48df-9276-ca525fb614b5",
@@ -110,24 +82,24 @@
       "road": "A58 - Bury Rd",
       "city": "Breightmet",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 9.0,
+      "confidence": 2.0,
+      "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.580725 -2.396464"
     },
     {
-      "id": "e0a97211-2743-470a-af8d-6f15e6a980b0",
+      "id": "3435874c-3e87-48f5-89d5-fbc317760d38",
       "title": "alert",
-      "published": "Wed Dec 30 16:39:02 +0000 2026",
+      "published": "Wed Dec 30 17:00:23 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
       "road": "M56 (E)",
       "city": "",
       "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 1.0,
-      "point": "53.386359 -2.275467"
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 4.0,
+      "point": "53.38625 -2.275525"
     }
   ]
 }
