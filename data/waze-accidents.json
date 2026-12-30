@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-30T22:40:49.043378+00:00",
+  "updatedAt": "2026-12-30T22:45:48.752889+00:00",
   "source": "Waze GeoRSS",
-  "count": 5,
+  "count": 6,
   "incidents": [
+    {
+      "id": "db6c157a-4e56-4ee8-a93f-901841d318d1",
+      "title": "alert",
+      "published": "Wed Dec 30 22:45:38 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "Longshaw Cl",
+      "city": "Crumpsall",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.514696 -2.225765"
+    },
     {
       "id": "d860b098-f376-45ff-921a-e89ba6542bdd",
       "title": "alert",
@@ -69,7 +83,7 @@
       "city": "Mottram in Longdendale",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
+      "reliability": 7.0,
       "reportRating": 0.0,
       "point": "53.457256 -2.013103"
     }
