@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T13:45:48.938292+00:00",
+  "updatedAt": "2026-12-30T13:50:48.887535+00:00",
   "source": "Waze GeoRSS",
-  "count": 5,
+  "count": 6,
   "incidents": [
     {
       "id": "c85b7b05-5136-4982-86f6-8f4ecac6459d",
@@ -68,10 +68,24 @@
       "road": "A57(M) > Ring Road",
       "city": "",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 8.0,
+      "confidence": 3.0,
+      "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.473215 -2.231849"
+    },
+    {
+      "id": "e41d5fc8-b7b3-4c26-8127-450a7b690e86",
+      "title": "alert",
+      "published": "Wed Dec 30 13:48:07 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A560 - Shaftesbury Ave",
+      "city": "",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.398662 -2.310795"
     }
   ]
 }
