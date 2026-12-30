@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-30T09:50:48.621371+00:00",
+  "updatedAt": "2026-12-30T09:55:48.725014+00:00",
   "source": "Waze GeoRSS",
-  "count": 1,
+  "count": 2,
   "incidents": [
+    {
+      "id": "bb62ce9a-a8c0-46c5-9cc3-61c5c01ef703",
+      "title": "alert",
+      "published": "Wed Dec 30 09:50:33 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "",
+      "country": "",
+      "confidence": 0.0,
+      "reliability": 8.0,
+      "reportRating": 0.0,
+      "point": "53.578036 -2.307755"
+    },
     {
       "id": "08b12926-984c-490f-975e-62ea43ae1d65",
       "title": "alert",
@@ -13,7 +27,7 @@
       "city": "Irlam",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 9.0,
+      "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.452198 -2.405309"
     }
