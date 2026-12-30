@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:50:48.876955+00:00",
+  "updatedAt": "2026-12-30T14:55:48.872221+00:00",
   "source": "Waze GeoRSS",
   "count": 6,
   "incidents": [
@@ -60,6 +60,20 @@
       "point": "53.506464 -2.255093"
     },
     {
+      "id": "40a3ae49-a63a-4340-bd47-6eaf05c9544b",
+      "title": "alert",
+      "published": "Wed Dec 30 14:52:38 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "",
+      "city": "Trafford Park",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 2.0,
+      "point": "53.461931 -2.339496"
+    },
+    {
       "id": "8b6d6a3c-d2d2-4b30-af6e-cbe2e3233e00",
       "title": "alert",
       "published": "Wed Dec 30 14:20:57 +0000 2026",
@@ -72,20 +86,6 @@
       "reliability": 10.0,
       "reportRating": 4.0,
       "point": "53.425326 -2.256977"
-    },
-    {
-      "id": "e41d5fc8-b7b3-4c26-8127-450a7b690e86",
-      "title": "alert",
-      "published": "Wed Dec 30 13:48:07 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A560 - Shaftesbury Ave",
-      "city": "",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 0.0,
-      "point": "53.398662 -2.310795"
     }
   ]
 }
