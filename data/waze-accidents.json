@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T14:20:48.725728+00:00",
+  "updatedAt": "2026-12-30T14:25:48.855872+00:00",
   "source": "Waze GeoRSS",
-  "count": 6,
+  "count": 8,
   "incidents": [
     {
       "id": "c85b7b05-5136-4982-86f6-8f4ecac6459d",
@@ -46,20 +46,6 @@
       "point": "53.528473 -2.130937"
     },
     {
-      "id": "1b25a4f5-a941-4492-a8b5-71b3dfa8adf5",
-      "title": "alert",
-      "published": "Wed Dec 30 13:51:56 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "Hollins Rd",
-      "city": "Oldham",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 1.0,
-      "point": "53.524814 -2.112928"
-    },
-    {
       "id": "64e5710a-63ff-4cc3-8381-f9d767a5ad74",
       "title": "alert",
       "published": "Wed Dec 30 14:18:29 +0000 2026",
@@ -68,10 +54,38 @@
       "road": "A57(M) > Ring Road",
       "city": "",
       "country": "UK",
-      "confidence": 1.0,
-      "reliability": 7.0,
+      "confidence": 2.0,
+      "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.473477 -2.231068"
+    },
+    {
+      "id": "8b6d6a3c-d2d2-4b30-af6e-cbe2e3233e00",
+      "title": "alert",
+      "published": "Wed Dec 30 14:20:57 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A5145 - Barlow Moor Rd",
+      "city": "Chorlton-cum-Hardy",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 4.0,
+      "point": "53.425326 -2.256977"
+    },
+    {
+      "id": "d422f119-0b49-488b-9678-e4af4e158aef",
+      "title": "alert",
+      "published": "Wed Dec 30 14:20:56 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A5103 - Princess Rd",
+      "city": "",
+      "country": "UK",
+      "confidence": 3.0,
+      "reliability": 10.0,
+      "reportRating": 3.0,
+      "point": "53.423577 -2.257536"
     },
     {
       "id": "e41d5fc8-b7b3-4c26-8127-450a7b690e86",
@@ -86,6 +100,20 @@
       "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.398662 -2.310795"
+    },
+    {
+      "id": "e6564e02-542a-411a-8e1b-7089762a4e32",
+      "title": "alert",
+      "published": "Wed Dec 30 14:25:32 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "A58 - Crompton Way",
+      "city": "Bolton",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.597037 -2.41097"
     }
   ]
 }
