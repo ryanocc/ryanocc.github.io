@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-30T12:55:48.798966+00:00",
+  "updatedAt": "2026-12-30T13:00:48.046877+00:00",
   "source": "Waze GeoRSS",
   "count": 4,
   "incidents": [
+    {
+      "id": "3bd0e749-9104-449b-b315-41f1f151a2c6",
+      "title": "alert",
+      "published": "Wed Dec 30 12:57:22 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "Carnarvon St",
+      "city": "Higher Broughton",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.506464 -2.255093"
+    },
     {
       "id": "cf41558c-819a-45f6-a9a5-16cb12d9dfa7",
       "title": "alert",
@@ -41,23 +55,9 @@
       "city": "Prestwich",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 6.0,
+      "reliability": 7.0,
       "reportRating": 2.0,
       "point": "53.539268 -2.280765"
-    },
-    {
-      "id": "91c6f041-63fb-4b4b-975c-4eb25706b7e6",
-      "title": "alert",
-      "published": "Wed Dec 30 11:32:41 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "M60 (ACW)",
-      "city": "",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 3.0,
-      "point": "53.477321 -2.374115"
     }
   ]
 }
