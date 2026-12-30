@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T16:50:48.775887+00:00",
+  "updatedAt": "2026-12-30T16:55:48.774504+00:00",
   "source": "Waze GeoRSS",
-  "count": 8,
+  "count": 9,
   "incidents": [
     {
       "id": "f5cd34ea-9489-4a28-948d-1519bd8194d7",
@@ -46,6 +46,20 @@
       "point": "53.506438 -2.255078"
     },
     {
+      "id": "a0cfcea5-a675-431f-a4ff-6cb0d062551c",
+      "title": "alert",
+      "published": "Wed Dec 30 16:52:33 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "M56 > Manchester",
+      "city": "",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 3.0,
+      "point": "53.386099 -2.275672"
+    },
+    {
       "id": "dfe17dec-9d27-4933-87d5-4d8a9c97a6e7",
       "title": "alert",
       "published": "Wed Dec 30 16:43:28 +0000 2026",
@@ -55,7 +69,7 @@
       "city": "",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
+      "reliability": 7.0,
       "reportRating": 0.0,
       "point": "53.350099 -2.164822"
     },
@@ -74,6 +88,20 @@
       "point": "53.403021 -2.267906"
     },
     {
+      "id": "a76bc82f-41e9-48df-9276-ca525fb614b5",
+      "title": "alert",
+      "published": "Wed Dec 30 16:43:48 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A58 - Bury Rd",
+      "city": "Breightmet",
+      "country": "UK",
+      "confidence": 2.0,
+      "reliability": 9.0,
+      "reportRating": 2.0,
+      "point": "53.580716 -2.397113"
+    },
+    {
       "id": "c9ded9e6-6ece-4fa8-a3d4-686ea439fcc8",
       "title": "alert",
       "published": "Wed Dec 30 16:47:01 +0000 2026",
@@ -83,23 +111,9 @@
       "city": "Breightmet",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 7.0,
+      "reliability": 9.0,
       "reportRating": 1.0,
       "point": "53.580725 -2.396464"
-    },
-    {
-      "id": "a76bc82f-41e9-48df-9276-ca525fb614b5",
-      "title": "alert",
-      "published": "Wed Dec 30 16:43:48 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A58 - Bury Rd",
-      "city": "Breightmet",
-      "country": "UK",
-      "confidence": 1.0,
-      "reliability": 8.0,
-      "reportRating": 2.0,
-      "point": "53.580716 -2.397113"
     },
     {
       "id": "e0a97211-2743-470a-af8d-6f15e6a980b0",
