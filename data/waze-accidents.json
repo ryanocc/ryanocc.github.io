@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:15:48.772815+00:00",
+  "updatedAt": "2026-12-30T17:20:48.731765+00:00",
   "source": "Waze GeoRSS",
   "count": 7,
   "incidents": [
@@ -32,20 +32,6 @@
       "point": "53.506438 -2.255078"
     },
     {
-      "id": "a0cfcea5-a675-431f-a4ff-6cb0d062551c",
-      "title": "alert",
-      "published": "Wed Dec 30 16:52:33 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "M56 > Manchester",
-      "city": "",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 3.0,
-      "point": "53.386099 -2.275672"
-    },
-    {
       "id": "37812487-183f-4450-b749-aa436b35601b",
       "title": "alert",
       "published": "Wed Dec 30 17:12:56 +0000 2026",
@@ -68,8 +54,8 @@
       "road": "A57 - Liverpool Rd",
       "city": "Irlam",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 1.0,
+      "reliability": 7.0,
       "reportRating": 3.0,
       "point": "53.459525 -2.399995"
     },
@@ -100,6 +86,20 @@
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.580725 -2.396464"
+    },
+    {
+      "id": "4498f12f-8497-490a-af5a-e775076d778b",
+      "title": "alert",
+      "published": "Wed Dec 30 17:16:14 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M56 (E)",
+      "city": "",
+      "country": "UK",
+      "confidence": 5.0,
+      "reliability": 10.0,
+      "reportRating": 2.0,
+      "point": "53.398845 -2.26895"
     }
   ]
 }
