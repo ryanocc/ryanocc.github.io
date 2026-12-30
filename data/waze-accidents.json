@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T21:35:48.718161+00:00",
+  "updatedAt": "2026-12-30T21:40:48.762358+00:00",
   "source": "Waze GeoRSS",
-  "count": 4,
+  "count": 5,
   "incidents": [
     {
       "id": "6cd75d53-7b02-4e4d-8b46-c90e983ef485",
@@ -58,6 +58,20 @@
       "reliability": 5.0,
       "reportRating": 3.0,
       "point": "53.551989 -2.236509"
+    },
+    {
+      "id": "ca4c60d6-790d-4542-ab0e-8363c3a9ef55",
+      "title": "alert",
+      "published": "Wed Dec 30 21:38:31 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M62 (W)",
+      "city": "",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 0.0,
+      "point": "53.590546 -2.144814"
     }
   ]
 }
