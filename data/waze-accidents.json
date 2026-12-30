@@ -1,22 +1,8 @@
 {
-  "updatedAt": "2026-12-30T17:55:48.772102+00:00",
+  "updatedAt": "2026-12-30T18:00:48.775058+00:00",
   "source": "Waze GeoRSS",
-  "count": 7,
+  "count": 4,
   "incidents": [
-    {
-      "id": "1e179328-679f-4cb0-a69d-937ee8b665d8",
-      "title": "alert",
-      "published": "Wed Dec 30 17:37:46 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "",
-      "city": "",
-      "country": "",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 0.0,
-      "point": "53.469013 -2.249763"
-    },
     {
       "id": "7373afbb-ca00-48bf-ac32-49483e180d18",
       "title": "alert",
@@ -46,32 +32,18 @@
       "point": "53.383386 -2.52432"
     },
     {
-      "id": "70354d24-7d44-4221-b76a-a083d777eac6",
+      "id": "dbb71089-b0ca-4759-99c1-7e75b642d0b2",
       "title": "alert",
-      "published": "Wed Dec 30 17:47:29 +0000 2026",
+      "published": "Wed Dec 30 17:54:09 +0000 2026",
       "type": "ACCIDENT",
-      "subtype": "",
-      "road": "Thorley Ln",
-      "city": "Wythenshawe",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 2.0,
-      "point": "53.370929 -2.277475"
-    },
-    {
-      "id": "37812487-183f-4450-b749-aa436b35601b",
-      "title": "alert",
-      "published": "Wed Dec 30 17:12:56 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "B5167 - Wythenshawe Rd",
-      "city": "Northern Moor",
+      "subtype": "ACCIDENT_MAJOR",
+      "road": "M56 (E)",
+      "city": "",
       "country": "UK",
       "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 2.0,
-      "point": "53.406874 -2.268364"
+      "point": "53.387264 -2.275022"
     },
     {
       "id": "4498f12f-8497-490a-af5a-e775076d778b",
@@ -86,20 +58,6 @@
       "reliability": 10.0,
       "reportRating": 2.0,
       "point": "53.399225 -2.268967"
-    },
-    {
-      "id": "dbb71089-b0ca-4759-99c1-7e75b642d0b2",
-      "title": "alert",
-      "published": "Wed Dec 30 17:54:09 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "M56 (E)",
-      "city": "",
-      "country": "UK",
-      "confidence": 1.0,
-      "reliability": 8.0,
-      "reportRating": 2.0,
-      "point": "53.387264 -2.275022"
     }
   ]
 }
