@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T20:30:48.711462+00:00",
+  "updatedAt": "2026-12-30T20:35:48.779488+00:00",
   "source": "Waze GeoRSS",
-  "count": 2,
+  "count": 3,
   "incidents": [
     {
       "id": "6cd75d53-7b02-4e4d-8b46-c90e983ef485",
@@ -13,7 +13,7 @@
       "city": "Spring View",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
+      "reliability": 6.0,
       "reportRating": 0.0,
       "point": "53.526471 -2.610466"
     },
@@ -27,9 +27,23 @@
       "city": "Manchester Airport",
       "country": "UK",
       "confidence": 1.0,
-      "reliability": 7.0,
+      "reliability": 9.0,
       "reportRating": 2.0,
       "point": "53.368626 -2.275439"
+    },
+    {
+      "id": "91c10870-0cc4-4ef1-bc11-24bca30b203c",
+      "title": "alert",
+      "published": "Wed Dec 30 20:32:12 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A6045 - Heywood Old Rd",
+      "city": "Bowlee",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.553824 -2.237297"
     }
   ]
 }
