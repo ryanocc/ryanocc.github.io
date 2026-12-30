@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T15:40:48.830044+00:00",
+  "updatedAt": "2026-12-30T15:45:48.880723+00:00",
   "source": "Waze GeoRSS",
-  "count": 4,
+  "count": 3,
   "incidents": [
     {
       "id": "10c2aef8-6786-448f-88fc-8fe4893031e3",
@@ -18,18 +18,18 @@
       "point": "53.422195 -2.540896"
     },
     {
-      "id": "c85b7b05-5136-4982-86f6-8f4ecac6459d",
+      "id": "4f73e691-e204-4a0e-b8ea-d63abd0c86de",
       "title": "alert",
-      "published": "Wed Dec 30 13:35:56 +0000 2026",
+      "published": "Wed Dec 30 15:43:32 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
-      "road": "St. Bartholomew's Dr",
-      "city": "Ordsall",
-      "country": "UK",
+      "road": "",
+      "city": "",
+      "country": "",
       "confidence": 0.0,
-      "reliability": 5.0,
-      "reportRating": 2.0,
-      "point": "53.474655 -2.27009"
+      "reliability": 6.0,
+      "reportRating": 0.0,
+      "point": "53.468353 -2.342995"
     },
     {
       "id": "97d0c277-dd0d-47de-b34a-ef54cca4f6ec",
@@ -44,20 +44,6 @@
       "reliability": 6.0,
       "reportRating": 0.0,
       "point": "53.5232 -2.284043"
-    },
-    {
-      "id": "7ef53c2a-1c66-496c-a348-ae960d0b57dc",
-      "title": "alert",
-      "published": "Wed Dec 30 15:23:39 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "Greenheys Ln W",
-      "city": "Hulme",
-      "country": "UK",
-      "confidence": 1.0,
-      "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.462703 -2.246213"
     }
   ]
 }
