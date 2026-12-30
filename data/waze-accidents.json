@@ -1,35 +1,21 @@
 {
-  "updatedAt": "2026-12-30T18:00:48.775058+00:00",
+  "updatedAt": "2026-12-30T18:05:48.788935+00:00",
   "source": "Waze GeoRSS",
-  "count": 4,
+  "count": 3,
   "incidents": [
     {
-      "id": "7373afbb-ca00-48bf-ac32-49483e180d18",
+      "id": "4498f12f-8497-490a-af5a-e775076d778b",
       "title": "alert",
-      "published": "Wed Dec 30 16:05:09 +0000 2026",
+      "published": "Wed Dec 30 17:16:14 +0000 2026",
       "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "Carnarvon St",
-      "city": "Higher Broughton",
+      "subtype": "",
+      "road": "M56 (E)",
+      "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
-      "reportRating": 0.0,
-      "point": "53.506438 -2.255078"
-    },
-    {
-      "id": "3caac338-2aca-48b7-9e7a-17c4fb39d9dc",
-      "title": "alert",
-      "published": "Wed Dec 30 17:53:31 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "ACCIDENT_MAJOR",
-      "road": "B5157 - Bell Ln",
-      "city": "Thelwall",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 5.0,
+      "reliability": 10.0,
       "reportRating": 2.0,
-      "point": "53.383386 -2.52432"
+      "point": "53.399225 -2.268967"
     },
     {
       "id": "dbb71089-b0ca-4759-99c1-7e75b642d0b2",
@@ -46,9 +32,9 @@
       "point": "53.387264 -2.275022"
     },
     {
-      "id": "4498f12f-8497-490a-af5a-e775076d778b",
+      "id": "7ed5bccf-898d-4ddd-be6b-721f3ada34c1",
       "title": "alert",
-      "published": "Wed Dec 30 17:16:14 +0000 2026",
+      "published": "Wed Dec 30 18:00:51 +0000 2026",
       "type": "ACCIDENT",
       "subtype": "",
       "road": "M56 (E)",
@@ -56,8 +42,8 @@
       "country": "UK",
       "confidence": 5.0,
       "reliability": 10.0,
-      "reportRating": 2.0,
-      "point": "53.399225 -2.268967"
+      "reportRating": 0.0,
+      "point": "53.383448 -2.277109"
     }
   ]
 }
