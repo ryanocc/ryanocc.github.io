@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T14:30:48.739705+00:00",
+  "updatedAt": "2026-12-30T14:35:48.787676+00:00",
   "source": "Waze GeoRSS",
-  "count": 9,
+  "count": 8,
   "incidents": [
     {
       "id": "10c2aef8-6786-448f-88fc-8fe4893031e3",
@@ -46,20 +46,6 @@
       "point": "53.506464 -2.255093"
     },
     {
-      "id": "cf41558c-819a-45f6-a9a5-16cb12d9dfa7",
-      "title": "alert",
-      "published": "Wed Dec 30 12:27:03 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "Wellington Rd",
-      "city": "Oldham",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
-      "reportRating": 3.0,
-      "point": "53.528473 -2.130937"
-    },
-    {
       "id": "fccc53b9-25f8-4fe2-b761-3a2921c6d62b",
       "title": "alert",
       "published": "Wed Dec 30 14:29:55 +0000 2026",
@@ -68,8 +54,8 @@
       "road": "A57(M) > Ring Road",
       "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
+      "confidence": 2.0,
+      "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.47343 -2.231215"
     },
@@ -88,20 +74,6 @@
       "point": "53.425326 -2.256977"
     },
     {
-      "id": "d422f119-0b49-488b-9678-e4af4e158aef",
-      "title": "alert",
-      "published": "Wed Dec 30 14:20:56 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A5103 - Princess Rd",
-      "city": "",
-      "country": "UK",
-      "confidence": 5.0,
-      "reliability": 10.0,
-      "reportRating": 3.0,
-      "point": "53.423577 -2.257536"
-    },
-    {
       "id": "e41d5fc8-b7b3-4c26-8127-450a7b690e86",
       "title": "alert",
       "published": "Wed Dec 30 13:48:07 +0000 2026",
@@ -116,6 +88,20 @@
       "point": "53.398662 -2.310795"
     },
     {
+      "id": "d422f119-0b49-488b-9678-e4af4e158aef",
+      "title": "alert",
+      "published": "Wed Dec 30 14:20:56 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A5103 - Princess Rd",
+      "city": "",
+      "country": "UK",
+      "confidence": 5.0,
+      "reliability": 10.0,
+      "reportRating": 3.0,
+      "point": "53.423577 -2.257536"
+    },
+    {
       "id": "e6564e02-542a-411a-8e1b-7089762a4e32",
       "title": "alert",
       "published": "Wed Dec 30 14:25:32 +0000 2026",
@@ -125,7 +111,7 @@
       "city": "Bolton",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 5.0,
+      "reliability": 6.0,
       "reportRating": 1.0,
       "point": "53.597037 -2.41097"
     }
