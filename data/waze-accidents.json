@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:15:48.752761+00:00",
+  "updatedAt": "2026-12-30T14:20:48.725728+00:00",
   "source": "Waze GeoRSS",
   "count": 6,
   "incidents": [
@@ -32,20 +32,6 @@
       "point": "53.506464 -2.255093"
     },
     {
-      "id": "9fa0730b-9f1c-4bde-833e-ddf5a6f56f4f",
-      "title": "alert",
-      "published": "Wed Dec 30 13:08:13 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "",
-      "city": "",
-      "country": "",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 0.0,
-      "point": "53.494976 -2.208428"
-    },
-    {
       "id": "cf41558c-819a-45f6-a9a5-16cb12d9dfa7",
       "title": "alert",
       "published": "Wed Dec 30 12:27:03 +0000 2026",
@@ -74,6 +60,20 @@
       "point": "53.524814 -2.112928"
     },
     {
+      "id": "64e5710a-63ff-4cc3-8381-f9d767a5ad74",
+      "title": "alert",
+      "published": "Wed Dec 30 14:18:29 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A57(M) > Ring Road",
+      "city": "",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 0.0,
+      "point": "53.473477 -2.231068"
+    },
+    {
       "id": "e41d5fc8-b7b3-4c26-8127-450a7b690e86",
       "title": "alert",
       "published": "Wed Dec 30 13:48:07 +0000 2026",
@@ -82,7 +82,7 @@
       "road": "A560 - Shaftesbury Ave",
       "city": "",
       "country": "UK",
-      "confidence": 4.0,
+      "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 0.0,
       "point": "53.398662 -2.310795"
