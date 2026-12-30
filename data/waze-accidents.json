@@ -1,22 +1,8 @@
 {
-  "updatedAt": "2026-12-30T18:50:48.788880+00:00",
+  "updatedAt": "2026-12-30T18:55:48.826759+00:00",
   "source": "Waze GeoRSS",
   "count": 2,
   "incidents": [
-    {
-      "id": "71024daa-435a-42c4-8829-f714cd37068a",
-      "title": "alert",
-      "published": "Wed Dec 30 18:37:54 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "M60 (S & E) > Manchester Airport",
-      "city": "",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 8.0,
-      "reportRating": 1.0,
-      "point": "53.485038 -2.375634"
-    },
     {
       "id": "3d55a95c-a69a-4f81-8794-445250ed0db4",
       "title": "alert",
@@ -30,6 +16,20 @@
       "reliability": 5.0,
       "reportRating": 1.0,
       "point": "53.376948 -2.472515"
+    },
+    {
+      "id": "b3e10eb7-47ad-439b-8cb0-a6c26794ee76",
+      "title": "alert",
+      "published": "Wed Dec 30 18:53:28 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A6 - Stockport Rd",
+      "city": "Ardwick",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 0.0,
+      "point": "53.470034 -2.222669"
     }
   ]
 }
