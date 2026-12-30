@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T13:50:48.887535+00:00",
+  "updatedAt": "2026-12-30T13:55:48.745758+00:00",
   "source": "Waze GeoRSS",
-  "count": 6,
+  "count": 7,
   "incidents": [
     {
       "id": "c85b7b05-5136-4982-86f6-8f4ecac6459d",
@@ -60,6 +60,20 @@
       "point": "53.528473 -2.130937"
     },
     {
+      "id": "1b25a4f5-a941-4492-a8b5-71b3dfa8adf5",
+      "title": "alert",
+      "published": "Wed Dec 30 13:51:56 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "Hollins Rd",
+      "city": "Oldham",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 5.0,
+      "reportRating": 1.0,
+      "point": "53.524814 -2.112928"
+    },
+    {
       "id": "6de04d1e-51e3-4910-9435-70cb47796d7f",
       "title": "alert",
       "published": "Wed Dec 30 13:43:22 +0000 2026",
@@ -68,7 +82,7 @@
       "road": "A57(M) > Ring Road",
       "city": "",
       "country": "UK",
-      "confidence": 3.0,
+      "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.473215 -2.231849"
@@ -82,8 +96,8 @@
       "road": "A560 - Shaftesbury Ave",
       "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 1.0,
+      "reliability": 8.0,
       "reportRating": 0.0,
       "point": "53.398662 -2.310795"
     }
