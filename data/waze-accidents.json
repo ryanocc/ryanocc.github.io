@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:50:48.730834+00:00",
+  "updatedAt": "2026-12-30T00:55:48.707149+00:00",
   "source": "Waze GeoRSS",
   "count": 3,
   "incidents": [
@@ -18,20 +18,6 @@
       "point": "53.521528 -2.166687"
     },
     {
-      "id": "5d4122e8-8ddc-4033-9622-2ef23cb0518f",
-      "title": "alert",
-      "published": "Tue Dec 29 23:01:18 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A672 - Oldham Rd",
-      "city": "",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 2.0,
-      "point": "53.649002 -1.94904"
-    },
-    {
       "id": "5038173a-5a65-44f1-bfd0-008abe63c2bf",
       "title": "alert",
       "published": "Wed Dec 30 00:19:34 +0000 2026",
@@ -44,6 +30,20 @@
       "reliability": 5.0,
       "reportRating": 0.0,
       "point": "53.649655 -1.949391"
+    },
+    {
+      "id": "5d4122e8-8ddc-4033-9622-2ef23cb0518f",
+      "title": "alert",
+      "published": "Tue Dec 29 23:01:18 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A672 - Oldham Rd",
+      "city": "",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 2.0,
+      "point": "53.649002 -1.94904"
     }
   ]
 }
