@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:55:48.830385+00:00",
+  "updatedAt": "2026-12-30T22:00:48.856318+00:00",
   "source": "Waze GeoRSS",
   "count": 5,
   "incidents": [
@@ -27,7 +27,7 @@
       "city": "Trafford Park",
       "country": "UK",
       "confidence": 0.0,
-      "reliability": 6.0,
+      "reliability": 7.0,
       "reportRating": 1.0,
       "point": "53.464872 -2.284382"
     },
@@ -46,20 +46,6 @@
       "point": "53.551989 -2.236509"
     },
     {
-      "id": "9432dd66-3e72-4b7e-944c-2e803db8a0ed",
-      "title": "alert",
-      "published": "Wed Dec 30 21:50:13 +0000 2026",
-      "type": "ACCIDENT",
-      "subtype": "",
-      "road": "A6045 - Heywood Old Rd",
-      "city": "Bowlee",
-      "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
-      "reportRating": 4.0,
-      "point": "53.55379 -2.237248"
-    },
-    {
       "id": "c1b218ca-c7b3-4ec3-a309-a9b329dce178",
       "title": "alert",
       "published": "Wed Dec 30 20:57:16 +0000 2026",
@@ -72,6 +58,20 @@
       "reliability": 8.0,
       "reportRating": 0.0,
       "point": "53.551108 -2.236152"
+    },
+    {
+      "id": "9432dd66-3e72-4b7e-944c-2e803db8a0ed",
+      "title": "alert",
+      "published": "Wed Dec 30 21:50:13 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A6045 - Heywood Old Rd",
+      "city": "Bowlee",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 4.0,
+      "point": "53.55379 -2.237248"
     }
   ]
 }
