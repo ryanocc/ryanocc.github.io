@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T08:05:48.714463+00:00",
+  "updatedAt": "2026-12-31T08:10:48.730799+00:00",
   "source": "Waze GeoRSS",
-  "count": 4,
+  "count": 5,
   "incidents": [
     {
       "id": "a17b6a31-88d8-48cd-8882-dc35800aa37f",
@@ -40,10 +40,24 @@
       "road": "",
       "city": "",
       "country": "UK",
-      "confidence": 3.0,
+      "confidence": 5.0,
       "reliability": 10.0,
       "reportRating": 1.0,
       "point": "53.334768 -2.213452"
+    },
+    {
+      "id": "8ce519b5-c423-4f95-88f0-51cdb925b01c",
+      "title": "alert",
+      "published": "Thu Dec 31 08:07:15 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M61 (S)",
+      "city": "",
+      "country": "UK",
+      "confidence": 2.0,
+      "reliability": 9.0,
+      "reportRating": 1.0,
+      "point": "53.603091 -2.575094"
     },
     {
       "id": "a6c3a3c9-d211-482e-a482-d74e88067552",
