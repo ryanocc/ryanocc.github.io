@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T00:40:48.786749+00:00",
+  "updatedAt": "2026-12-31T00:45:48.789910+00:00",
   "source": "Waze GeoRSS",
-  "count": 2,
+  "count": 3,
   "incidents": [
     {
       "id": "db6c157a-4e56-4ee8-a93f-901841d318d1",
@@ -26,10 +26,24 @@
       "road": "J5 to A5103",
       "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 5.0,
+      "confidence": 1.0,
+      "reliability": 8.0,
       "reportRating": 1.0,
-      "point": "53.414311 -2.26962"
+      "point": "53.414311 -2.269617"
+    },
+    {
+      "id": "6bba6d82-cd09-416f-bfbe-64a8d54eb1cf",
+      "title": "alert",
+      "published": "Thu Dec 31 00:41:29 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "M60 (ACW)",
+      "city": "",
+      "country": "UK",
+      "confidence": 1.0,
+      "reliability": 7.0,
+      "reportRating": 1.0,
+      "point": "53.414289 -2.270522"
     }
   ]
 }
