@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-31T06:50:48.579896+00:00",
+  "updatedAt": "2026-12-31T06:55:48.831995+00:00",
   "source": "Waze GeoRSS",
-  "count": 2,
+  "count": 3,
   "incidents": [
+    {
+      "id": "ae0400f7-95d9-4762-a7ab-8213e9d5ff33",
+      "title": "alert",
+      "published": "Thu Dec 31 06:50:59 +0000 2026",
+      "type": "ACCIDENT",
+      "subtype": "",
+      "road": "A576 - Centenary Way",
+      "city": "Trafford Park",
+      "country": "UK",
+      "confidence": 0.0,
+      "reliability": 6.0,
+      "reportRating": 3.0,
+      "point": "53.476164 -2.325765"
+    },
     {
       "id": "b2838a38-24b8-458a-83f2-eb7c79006d51",
       "title": "alert",
@@ -26,8 +40,8 @@
       "road": "M60 (CW)",
       "city": "",
       "country": "UK",
-      "confidence": 0.0,
-      "reliability": 6.0,
+      "confidence": 1.0,
+      "reliability": 8.0,
       "reportRating": 1.0,
       "point": "53.46794 -2.138711"
     }
